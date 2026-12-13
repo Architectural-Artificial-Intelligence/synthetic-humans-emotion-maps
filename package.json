@@ -1,0 +1,17 @@
+{
+  "name": "360-panas-analyzer",
+  "version": "1.0.0",
+  "description": "Convert 360° images to perspective views and evaluate them with an OpenAI vision model using the PANAS scale",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "analyze": "node index.js"
+  },
+  "dependencies": {
+    "sharp": "^0.34.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

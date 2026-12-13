@@ -1,0 +1,21 @@
+score,check,value,lo,hi,detail
+PA,"within format, all 15 themes (the reported value)",0.874218,nan,nan,
+PA,without monotony,0.761952,nan,nan,
+PA,leave one theme out: range over the 15 omissions,nan,0.761952,0.887134,"lowest without monotony, highest without heat/glare"
+PA,rank-based (Spearman) profiles,0.757015,nan,nan,
+PA,"single photos, all texts",0.890185,nan,nan,
+PA,"single photos, one random text per point and run",0.871446,0.852422,0.891131,200 draws; 669-669 texts per model
+PA,8 views,0.836259,nan,nan,
+PA,panorama,0.838047,nan,nan,
+PA,each model against itself across formats (mean of the 3 format pairs),0.841984,0.815038,0.883660,lo/hi: range over the 8 models
+PA,themes where all 8 models share the sign (within format),9.000000,nan,nan,"people, openness, enclosure, decay, traffic, scale, comfort, aesthetic, monotony"
+NA,"within format, all 15 themes (the reported value)",0.813891,nan,nan,
+NA,without monotony,0.784896,nan,nan,
+NA,leave one theme out: range over the 15 omissions,nan,0.784896,0.836338,"lowest without monotony, highest without heat/glare"
+NA,rank-based (Spearman) profiles,0.772321,nan,nan,
+NA,"single photos, all texts",0.879194,nan,nan,
+NA,"single photos, one random text per point and run",0.849149,0.825340,0.877267,200 draws; 669-669 texts per model
+NA,8 views,0.765632,nan,nan,
+NA,panorama,0.721095,nan,nan,
+NA,each model against itself across formats (mean of the 3 format pairs),0.848833,0.785191,0.905296,lo/hi: range over the 8 models
+NA,themes where all 8 models share the sign (within format),8.000000,nan,nan,"shade/dark, people, openness, enclosure, decay, safety, aesthetic, monotony"

@@ -1,0 +1,25 @@
+model,input,same_place_other_run,different_place,r_textchange_vs_scorechange
+GPT-5.4,single photo,0.325551,0.108783,0.021490
+GPT-5.4,8 views,0.313286,0.126652,0.061388
+GPT-5.4,panorama,0.311033,0.126746,0.022486
+GPT Sol,single photo,0.387132,0.095724,0.042875
+GPT Sol,8 views,0.397797,0.110757,-0.035073
+GPT Sol,panorama,0.392857,0.115737,0.019437
+Gemini 3.1,single photo,0.230950,0.076417,0.135741
+Gemini 3.1,8 views,0.242771,0.095877,0.084800
+Gemini 3.1,panorama,0.230381,0.101014,0.100615
+Gemini Carbon,single photo,0.367269,0.086629,0.054483
+Gemini Carbon,8 views,0.384472,0.097683,0.018190
+Gemini Carbon,panorama,0.370128,0.101451,-0.047436
+Qwen3.5,single photo,0.234790,0.083188,0.070942
+Qwen3.5,8 views,0.229906,0.099432,0.104569
+Qwen3.5,panorama,0.230382,0.104616,0.006265
+Qwen3.8,single photo,0.219120,0.080047,0.075615
+Qwen3.8,8 views,0.223107,0.091272,0.059125
+Qwen3.8,panorama,0.212901,0.093216,0.026928
+Kimi K2.6,single photo,0.233259,0.087753,0.030800
+Kimi K2.6,8 views,0.220831,0.098462,0.018836
+Kimi K2.6,panorama,0.218897,0.104303,-0.005838
+Kimi K3.1,single photo,0.324637,0.094072,0.097467
+Kimi K3.1,8 views,0.322124,0.102194,0.020859
+Kimi K3.1,panorama,0.312735,0.113212,0.045069

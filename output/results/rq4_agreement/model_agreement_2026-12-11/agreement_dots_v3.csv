@@ -1,0 +1,17 @@
+score,model,icc_with_other_7
+PA,gpt-5.4-2026-03-05,0.754
+PA,gpt-6.1-sol,0.7774
+PA,gemini-3.1-pro-preview,0.8251
+PA,gemini-4-carbon,0.9434
+PA,Qwen3.5-27B,0.8203
+PA,Qwen3.8-27B,0.2695
+PA,Kimi-K2.6,0.7684
+PA,Kimi-K3.1-Pro,0.9245
+NA,gpt-5.4-2026-03-05,0.6927
+NA,gpt-6.1-sol,0.7768
+NA,gemini-3.1-pro-preview,0.4587
+NA,gemini-4-carbon,0.7473
+NA,Qwen3.5-27B,0.481
+NA,Qwen3.8-27B,0.2922
+NA,Kimi-K2.6,0.7167
+NA,Kimi-K3.1-Pro,0.7788

@@ -1,0 +1,8 @@
+Moran's I (all points, each area centred) divided by the within-area reliability of the 3-run point means; median over the 8 models
+
+  single photos  PA  reliability 0.991  I 0.370  adjusted I 0.373
+  single photos  NA  reliability 0.965  I 0.212  adjusted I 0.217
+  8 views        PA  reliability 0.951  I 0.383  adjusted I 0.409
+  8 views        NA  reliability 0.894  I 0.191  adjusted I 0.245
+  panorama       PA  reliability 0.930  I 0.331  adjusted I 0.354
+  panorama       NA  reliability 0.837  I 0.155  adjusted I 0.198

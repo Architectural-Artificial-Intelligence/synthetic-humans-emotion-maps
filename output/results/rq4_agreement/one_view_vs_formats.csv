@@ -1,0 +1,25 @@
+score,kind,name,n,estimate,sd_between,eta2_garden,lo,hi
+PA,input,one view,223,0.860517,4.500051,0.143072,,
+PA,input,level views,223,0.831271,3.880199,0.067174,,
+PA,input,up views,223,0.889764,5.119903,0.218970,,
+PA,input,8 views,223,0.851008,3.933670,0.062052,,
+PA,input,panorama,223,0.819279,3.473879,0.058711,,
+PA,input,mean of 8 single photos,223,0.948517,3.687367,0.210281,,
+PA,difference,one view - 8 views,223,0.009509,,,-0.010957,0.033306
+PA,difference,level views - 8 views,223,-0.019737,,,-0.040977,0.002055
+PA,difference,up views - 8 views,223,0.038756,,,0.013702,0.068449
+PA,difference,one view - panorama,223,0.041238,,,0.017361,0.069243
+PA,difference,level views - panorama,223,0.011992,,,-0.010084,0.037511
+PA,difference,up views - panorama,223,0.070485,,,0.040937,0.105969
+NA,input,one view,223,0.567825,1.659135,0.076962,,
+NA,input,level views,223,0.583083,1.687240,0.045262,,
+NA,input,up views,223,0.552567,1.631030,0.108662,,
+NA,input,8 views,223,0.521726,1.269133,0.022858,,
+NA,input,panorama,223,0.500298,1.055327,0.026749,,
+NA,input,mean of 8 single photos,223,0.683045,1.157193,0.143429,,
+NA,difference,one view - 8 views,223,0.046099,,,-0.002946,0.100530
+NA,difference,level views - 8 views,223,0.061358,,,0.016917,0.108006
+NA,difference,up views - 8 views,223,0.030841,,,-0.032559,0.100180
+NA,difference,one view - panorama,223,0.067527,,,0.013043,0.121934
+NA,difference,level views - panorama,223,0.082786,,,0.036921,0.134143
+NA,difference,up views - panorama,223,0.052269,,,-0.013274,0.118891

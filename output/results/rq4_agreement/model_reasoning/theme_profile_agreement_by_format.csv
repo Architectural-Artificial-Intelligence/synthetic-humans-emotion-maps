@@ -1,0 +1,13 @@
+score,basis,mean_r,min_r,max_r,models
+PA,within format (mean of the 3 formats' r),0.874218,0.775078,0.952167,8
+PA,single photo,0.890185,0.806762,0.985042,8
+PA,8 views,0.836259,0.663340,0.922718,8
+PA,panorama,0.838047,0.711648,0.929423,8
+NA,within format (mean of the 3 formats' r),0.813891,0.628197,0.944064,8
+NA,single photo,0.879194,0.793677,0.968801,8
+NA,8 views,0.765632,0.554251,0.938684,8
+NA,panorama,0.721095,0.364275,0.926459,8
+net,within format (mean of the 3 formats' r),0.881663,0.763082,0.968067,8
+net,single photo,0.899541,0.824913,0.984003,8
+net,8 views,0.854940,0.673440,0.944462,8
+net,panorama,0.834646,0.713774,0.943469,8

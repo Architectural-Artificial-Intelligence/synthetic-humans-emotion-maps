@@ -1,0 +1,73 @@
+model,input,score,n_places,sig_raw,sig_fdr,range_ge3,range_ge5,median_range,max_range
+gpt-5.4-2026-03-05,single photo,net,243,117,99,0,0,0.71,1.8
+gpt-5.4-2026-03-05,single photo,PA,243,154,146,0,0,0.68,1.99
+gpt-5.4-2026-03-05,single photo,NA,243,145,129,0,0,0.3,1.13
+gpt-5.4-2026-03-05,8 views,net,243,121,95,29,1,1.9,6.0
+gpt-5.4-2026-03-05,8 views,PA,243,167,157,36,1,1.6,5.8
+gpt-5.4-2026-03-05,8 views,NA,243,154,129,1,0,0.8,3.4
+gpt-5.4-2026-03-05,panorama,net,243,120,92,23,1,1.6,5.5
+gpt-5.4-2026-03-05,panorama,PA,243,159,137,29,1,1.5,5.8
+gpt-5.4-2026-03-05,panorama,NA,243,147,131,0,0,0.7,2.9
+gpt-6.1-sol,single photo,net,243,123,97,0,0,0.39,1.81
+gpt-6.1-sol,single photo,PA,243,145,135,0,0,0.38,1.46
+gpt-6.1-sol,single photo,NA,243,153,140,0,0,0.19,0.78
+gpt-6.1-sol,8 views,net,243,139,122,4,0,1.1,3.8
+gpt-6.1-sol,8 views,PA,243,187,177,5,0,0.95,3.5
+gpt-6.1-sol,8 views,NA,243,188,181,0,0,0.5,2.05
+gpt-6.1-sol,panorama,net,243,150,137,5,0,1.15,4.0
+gpt-6.1-sol,panorama,PA,243,186,178,4,0,1.05,3.9
+gpt-6.1-sol,panorama,NA,243,197,185,0,0,0.45,1.5
+gemini-3.1-pro-preview,single photo,net,243,128,109,12,0,1.34,4.24
+gemini-3.1-pro-preview,single photo,PA,243,145,126,1,0,1.16,3.61
+gemini-3.1-pro-preview,single photo,NA,243,143,132,1,0,0.55,3.45
+gemini-3.1-pro-preview,8 views,net,243,144,121,133,60,3.2,16.2
+gemini-3.1-pro-preview,8 views,PA,243,189,180,136,60,3.1,16.5
+gemini-3.1-pro-preview,8 views,NA,243,149,116,6,2,0.7,6.7
+gemini-3.1-pro-preview,panorama,net,243,145,125,150,61,3.5,12.2
+gemini-3.1-pro-preview,panorama,PA,243,188,180,139,64,3.5,11.0
+gemini-3.1-pro-preview,panorama,NA,243,159,133,7,1,0.7,6.1
+gemini-4-carbon,single photo,net,243,133,114,0,0,0.41,1.32
+gemini-4-carbon,single photo,PA,243,144,138,0,0,0.4,1.16
+gemini-4-carbon,single photo,NA,243,120,95,0,0,0.17,0.61
+gemini-4-carbon,8 views,net,243,154,141,4,0,1.2,4.1
+gemini-4-carbon,8 views,PA,243,191,181,2,0,1.15,3.8
+gemini-4-carbon,8 views,NA,243,134,92,0,0,0.4,1.5
+gemini-4-carbon,panorama,net,243,156,145,2,0,1.15,3.3
+gemini-4-carbon,panorama,PA,243,192,182,4,0,1.1,3.4
+gemini-4-carbon,panorama,NA,243,127,81,0,0,0.31,1.5
+Qwen3.5-27B,single photo,net,243,113,82,12,0,1.54,4.58
+Qwen3.5-27B,single photo,PA,243,124,102,4,0,1.25,4.05
+Qwen3.5-27B,single photo,NA,243,143,130,2,0,0.99,3.34
+Qwen3.5-27B,8 views,net,243,148,127,175,102,4.4,13.4
+Qwen3.5-27B,8 views,PA,243,153,141,154,73,3.8,11.9
+Qwen3.5-27B,8 views,NA,243,184,175,88,29,2.4,9.8
+Qwen3.5-27B,panorama,net,243,135,121,162,88,4.1,10.4
+Qwen3.5-27B,panorama,PA,243,149,138,141,61,3.4,10.8
+Qwen3.5-27B,panorama,NA,243,178,168,68,20,2.0,8.5
+Qwen3.8-27B,single photo,net,243,110,65,3,0,1.17,3.76
+Qwen3.8-27B,single photo,PA,243,160,152,6,0,1.24,3.9
+Qwen3.8-27B,single photo,NA,243,155,139,0,0,0.86,2.31
+Qwen3.8-27B,8 views,net,243,117,89,133,55,3.3,10.3
+Qwen3.8-27B,8 views,PA,243,188,179,144,59,3.4,9.5
+Qwen3.8-27B,8 views,NA,243,206,202,91,18,2.5,7.2
+Qwen3.8-27B,panorama,net,243,107,77,126,39,3.2,8.9
+Qwen3.8-27B,panorama,PA,243,181,176,135,45,3.3,9.9
+Qwen3.8-27B,panorama,NA,243,216,214,77,13,2.2,6.8
+Kimi-K2.6,single photo,net,243,109,89,0,0,0.93,2.74
+Kimi-K2.6,single photo,PA,243,156,141,1,0,1.0,3.0
+Kimi-K2.6,single photo,NA,243,152,141,0,0,0.49,2.14
+Kimi-K2.6,8 views,net,243,142,126,121,37,3.0,11.2
+Kimi-K2.6,8 views,PA,243,195,191,129,41,3.2,8.8
+Kimi-K2.6,8 views,NA,243,205,202,21,4,1.3,6.4
+Kimi-K2.6,panorama,net,243,137,124,103,30,2.6,8.4
+Kimi-K2.6,panorama,PA,243,196,193,107,34,2.6,8.7
+Kimi-K2.6,panorama,NA,243,206,197,11,0,1.1,4.7
+Kimi-K3.1-Pro,single photo,net,243,145,132,0,0,0.81,2.65
+Kimi-K3.1-Pro,single photo,PA,243,146,141,0,0,0.71,2.69
+Kimi-K3.1-Pro,single photo,NA,243,147,139,0,0,0.31,1.37
+Kimi-K3.1-Pro,8 views,net,243,154,138,42,4,1.9,10.6
+Kimi-K3.1-Pro,8 views,PA,243,201,188,35,1,1.8,6.6
+Kimi-K3.1-Pro,8 views,NA,243,158,133,3,0,0.6,4.2
+Kimi-K3.1-Pro,panorama,net,243,141,130,42,7,1.8,9.3
+Kimi-K3.1-Pro,panorama,PA,243,185,182,44,3,1.9,5.8
+Kimi-K3.1-Pro,panorama,NA,243,143,117,2,0,0.5,3.6

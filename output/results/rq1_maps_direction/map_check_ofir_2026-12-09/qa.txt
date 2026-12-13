@@ -1,0 +1,5 @@
+rules.json sha256 1f0c3f8b312231860ab5f95167c3ef405a54513423976914f08b278bdb2228ad; RULES_AMENDMENT_1.md sha256 64b52bbf50b1efdc81733a3f05e3a9aa499b762b36d9aebd2d8e9ddc7263a5a8
+gate: distances.npz equals the 12-05 file in all 12 arrays
+gate: decision.json equal to 12-05; check_gains.csv, check_per_spot.csv, CHECK_results.txt byte-identical to 12-05
+12-05 map_check/ files unchanged: 137 files, sha256 compared before and after
+heatmap loaded: False; make_check_assets loaded: False

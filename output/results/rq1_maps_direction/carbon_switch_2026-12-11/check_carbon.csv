@@ -1,0 +1,7 @@
+score,area,spots,gain,passes,models_reaching_margin_of_8,gain_squared_miss,gain_median_miss,boot_share_at_or_above_margin,boot_lo,boot_hi
+PA,Yaakov garden,98,0.2751,True,8,0.3898,0.4312,0.9998,0.1755,0.3654
+PA,"Louis hall, ground floor",58,0.2022,True,8,0.4356,0.0796,0.9424,0.0671,0.3132
+PA,Second floor,39,0.2809,True,8,0.5256,0.2549,0.9912,0.1292,0.4013
+NA,Yaakov garden,98,0.1285,True,6,0.1697,-0.0934,0.7082,0.0204,0.2273
+NA,"Louis hall, ground floor",58,0.2714,True,5,0.4279,0.2493,0.9912,0.1392,0.3788
+NA,Second floor,39,0.2732,True,2,0.4759,0.1532,0.98,0.11,0.4244

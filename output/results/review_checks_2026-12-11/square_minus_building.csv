@@ -1,0 +1,49 @@
+score,format,model,gap
+PA,panorama,GPT-5.4,2.7262
+PA,panorama,GPT Sol,2.3669
+PA,panorama,Gemini 3.1,2.4511
+PA,panorama,Gemini Carbon,1.1667
+PA,panorama,Qwen3.5,1.556
+PA,panorama,Qwen3.8,0.9483
+PA,panorama,Kimi K2.6,0.6749
+PA,panorama,Kimi K3.1,1.4192
+PA,8 views,GPT-5.4,2.7883
+PA,8 views,GPT Sol,2.6683
+PA,8 views,Gemini 3.1,2.874
+PA,8 views,Gemini Carbon,0.9696
+PA,8 views,Qwen3.5,2.3449
+PA,8 views,Qwen3.8,1.2702
+PA,8 views,Kimi K2.6,0.5683
+PA,8 views,Kimi K3.1,1.7398
+PA,single photos,GPT-5.4,3.511
+PA,single photos,GPT Sol,4.1307
+PA,single photos,Gemini 3.1,4.3288
+PA,single photos,Gemini Carbon,3.7168
+PA,single photos,Qwen3.5,3.6771
+PA,single photos,Qwen3.8,1.845
+PA,single photos,Kimi K2.6,2.599
+PA,single photos,Kimi K3.1,3.4679
+NA,panorama,GPT-5.4,0.3683
+NA,panorama,GPT Sol,0.2734
+NA,panorama,Gemini 3.1,-0.093
+NA,panorama,Gemini Carbon,0.2055
+NA,panorama,Qwen3.5,-1.1294
+NA,panorama,Qwen3.8,-0.2696
+NA,panorama,Kimi K2.6,-0.1467
+NA,panorama,Kimi K3.1,-0.2378
+NA,8 views,GPT-5.4,0.3407
+NA,8 views,GPT Sol,0.147
+NA,8 views,Gemini 3.1,-0.0239
+NA,8 views,Gemini Carbon,0.2335
+NA,8 views,Qwen3.5,-0.9393
+NA,8 views,Qwen3.8,-0.4593
+NA,8 views,Kimi K2.6,-0.3763
+NA,8 views,Kimi K3.1,-0.5265
+NA,single photos,GPT-5.4,0.0486
+NA,single photos,GPT Sol,-0.3385
+NA,single photos,Gemini 3.1,-0.7397
+NA,single photos,Gemini Carbon,-0.6233
+NA,single photos,Qwen3.5,-1.9294
+NA,single photos,Qwen3.8,-1.0785
+NA,single photos,Kimi K2.6,-0.8385
+NA,single photos,Kimi K3.1,-1.0098

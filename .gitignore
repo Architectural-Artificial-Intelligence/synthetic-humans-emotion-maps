@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.venv/
+data/images/views_v2/
+data/runs/raw_output_*/
+data/runs/batches*/**/*.jsonl
+data/runs/batches*/state.json
+output/supplement/
+output/test/

@@ -1,0 +1,71 @@
+Moran's I (4 nearest neighbours on the same plan; 999 shuffles within area). Median over 8 models [min-max];
+'sig' = models with p < .05. r = correlation of a point with the mean of its 4 neighbours.
+
+single photos PA  outdoors n= 98  I 0.36 [0.29-0.45]  r 0.53  sig 8/8  area-centred I 0.36 [0.29-0.45] sig 8/8
+single photos PA  indoors  n=125  I 0.43 [0.41-0.51]  r 0.58  sig 8/8  area-centred I 0.37 [0.34-0.45] sig 8/8
+single photos PA  all      n=223  I 0.56 [0.51-0.60]  r 0.68  sig 8/8  area-centred I 0.37 [0.34-0.43] sig 8/8
+single photos NA  outdoors n= 98  I 0.26 [0.10-0.49]  r 0.40  sig 7/8  area-centred I 0.26 [0.10-0.49] sig 7/8
+single photos NA  indoors  n=125  I 0.22 [0.18-0.33]  r 0.35  sig 8/8  area-centred I 0.19 [0.17-0.31] sig 8/8
+single photos NA  all      n=223  I 0.36 [0.26-0.47]  r 0.50  sig 8/8  area-centred I 0.21 [0.15-0.29] sig 8/8
+8 views       PA  outdoors n= 98  I 0.47 [0.39-0.55]  r 0.62  sig 8/8  area-centred I 0.47 [0.39-0.55] sig 8/8
+8 views       PA  indoors  n=125  I 0.39 [0.33-0.49]  r 0.54  sig 8/8  area-centred I 0.33 [0.26-0.42] sig 8/8
+8 views       PA  all      n=223  I 0.45 [0.40-0.50]  r 0.61  sig 8/8  area-centred I 0.38 [0.34-0.42] sig 8/8
+8 views       NA  outdoors n= 98  I 0.29 [0.16-0.34]  r 0.43  sig 8/8  area-centred I 0.29 [0.16-0.34] sig 8/8
+8 views       NA  indoors  n=125  I 0.20 [0.07-0.35]  r 0.31  sig 7/8  area-centred I 0.15 [0.03-0.28] sig 7/8
+8 views       NA  all      n=223  I 0.24 [0.14-0.34]  r 0.36  sig 8/8  area-centred I 0.19 [0.10-0.29] sig 8/8
+panorama      PA  outdoors n= 98  I 0.41 [0.30-0.48]  r 0.59  sig 8/8  area-centred I 0.41 [0.30-0.48] sig 8/8
+panorama      PA  indoors  n=125  I 0.35 [0.29-0.43]  r 0.51  sig 8/8  area-centred I 0.29 [0.25-0.33] sig 8/8
+panorama      PA  all      n=223  I 0.40 [0.37-0.45]  r 0.56  sig 8/8  area-centred I 0.33 [0.30-0.35] sig 8/8
+panorama      NA  outdoors n= 98  I 0.15 [0.04-0.40]  r 0.24  sig 6/8  area-centred I 0.15 [0.04-0.40] sig 6/8
+panorama      NA  indoors  n=125  I 0.23 [0.04-0.42]  r 0.34  sig 7/8  area-centred I 0.20 [0.01-0.37] sig 7/8
+panorama      NA  all      n=223  I 0.22 [0.12-0.36]  r 0.33  sig 8/8  area-centred I 0.16 [0.10-0.31] sig 8/8
+
+Each area on its own (step 2): median I over 8 models [min-max], models with p < .05
+single photos PA  Yaakov garden             n= 98  I 0.36 [0.29-0.45]  sig 8/8
+single photos PA  Louis hall, ground floor  n= 58  I 0.52 [0.48-0.62]  sig 8/8
+single photos PA  Second floor              n= 39  I 0.19 [0.17-0.23]  sig 8/8
+single photos PA  Louis balcony             n= 19  I 0.10 [-0.05-0.25]  sig 1/8
+single photos PA  Sela hall                 n=  9  I -0.03 [-0.14--0.00]  sig 0/8
+single photos NA  Yaakov garden             n= 98  I 0.26 [0.10-0.49]  sig 7/8
+single photos NA  Louis hall, ground floor  n= 58  I 0.28 [0.20-0.45]  sig 8/8
+single photos NA  Second floor              n= 39  I 0.11 [0.09-0.28]  sig 3/8
+single photos NA  Louis balcony             n= 19  I 0.06 [-0.01-0.25]  sig 2/8
+single photos NA  Sela hall                 n=  9  I 0.02 [-0.06-0.04]  sig 4/8
+8 views       PA  Yaakov garden             n= 98  I 0.47 [0.39-0.55]  sig 8/8
+8 views       PA  Louis hall, ground floor  n= 58  I 0.47 [0.39-0.56]  sig 8/8
+8 views       PA  Second floor              n= 39  I 0.16 [0.11-0.24]  sig 5/8
+8 views       PA  Louis balcony             n= 19  I 0.28 [0.09-0.56]  sig 6/8
+8 views       PA  Sela hall                 n=  9  I -0.03 [-0.10-0.09]  sig 0/8
+8 views       NA  Yaakov garden             n= 98  I 0.29 [0.16-0.34]  sig 8/8
+8 views       NA  Louis hall, ground floor  n= 58  I 0.27 [0.05-0.36]  sig 7/8
+8 views       NA  Second floor              n= 39  I 0.10 [-0.04-0.26]  sig 3/8
+8 views       NA  Louis balcony             n= 19  I -0.10 [-0.15-0.04]  sig 0/8
+8 views       NA  Sela hall                 n=  9  I -0.01 [-0.09-0.09]  sig 3/8
+panorama      PA  Yaakov garden             n= 98  I 0.41 [0.30-0.48]  sig 8/8
+panorama      PA  Louis hall, ground floor  n= 58  I 0.41 [0.35-0.49]  sig 8/8
+panorama      PA  Second floor              n= 39  I 0.19 [0.14-0.24]  sig 6/8
+panorama      PA  Louis balcony             n= 19  I -0.04 [-0.12-0.35]  sig 2/8
+panorama      PA  Sela hall                 n=  9  I -0.03 [-0.20-0.13]  sig 1/8
+panorama      NA  Yaakov garden             n= 98  I 0.15 [0.04-0.40]  sig 6/8
+panorama      NA  Louis hall, ground floor  n= 58  I 0.29 [0.09-0.45]  sig 7/8
+panorama      NA  Second floor              n= 39  I 0.09 [-0.10-0.19]  sig 1/8
+panorama      NA  Louis balcony             n= 19  I -0.09 [-0.23-0.04]  sig 0/8
+panorama      NA  Sela hall                 n=  9  I -0.03 [-0.17-0.04]  sig 1/8
+
+Mean score outdoors vs indoors (single photos, mean of 8 views and 3 runs):
+  GPT-5.4        PA  outdoors  28.4  indoors  24.8  diff  +3.5
+  GPT-5.4        NA  outdoors  12.5  indoors  12.5  diff  +0.0
+  GPT Sol        PA  outdoors  29.2  indoors  25.1  diff  +4.1
+  GPT Sol        NA  outdoors  12.8  indoors  13.2  diff  -0.3
+  Gemini 3.1     PA  outdoors  25.0  indoors  20.7  diff  +4.3
+  Gemini 3.1     NA  outdoors  12.3  indoors  13.0  diff  -0.7
+  Gemini Carbon  PA  outdoors  25.4  indoors  21.6  diff  +3.7
+  Gemini Carbon  NA  outdoors  12.8  indoors  13.4  diff  -0.6
+  Qwen3.5        PA  outdoors  27.9  indoors  24.3  diff  +3.7
+  Qwen3.5        NA  outdoors  12.7  indoors  14.7  diff  -1.9
+  Qwen3.8        PA  outdoors  21.8  indoors  19.9  diff  +1.8
+  Qwen3.8        NA  outdoors  13.6  indoors  14.7  diff  -1.1
+  Kimi K2.6      PA  outdoors  26.5  indoors  23.9  diff  +2.6
+  Kimi K2.6      NA  outdoors  12.6  indoors  13.5  diff  -0.8
+  Kimi K3.1      PA  outdoors  26.4  indoors  23.0  diff  +3.5
+  Kimi K3.1      NA  outdoors  12.9  indoors  14.0  diff  -1.0

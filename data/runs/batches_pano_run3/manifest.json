@@ -1,0 +1,1465 @@
+{
+  "condition": "pano",
+  "promptHash": "95119586ad84",
+  "jpegQuality": 90,
+  "views": [
+    {
+      "id": "p001",
+      "spot": "1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\1\\1_equirectangular.png"
+    },
+    {
+      "id": "p002",
+      "spot": "10",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\10\\10_equirectangular.png"
+    },
+    {
+      "id": "p003",
+      "spot": "100",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\100\\100_equirectangular.png"
+    },
+    {
+      "id": "p004",
+      "spot": "101",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\101\\101_equirectangular.png"
+    },
+    {
+      "id": "p005",
+      "spot": "102",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\102\\102_equirectangular.png"
+    },
+    {
+      "id": "p006",
+      "spot": "103",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\103\\103_equirectangular.png"
+    },
+    {
+      "id": "p007",
+      "spot": "104",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\104\\104_equirectangular.png"
+    },
+    {
+      "id": "p008",
+      "spot": "105",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\105\\105_equirectangular.png"
+    },
+    {
+      "id": "p009",
+      "spot": "106",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\106\\106_equirectangular.png"
+    },
+    {
+      "id": "p010",
+      "spot": "107",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\107\\107_equirectangular.png"
+    },
+    {
+      "id": "p011",
+      "spot": "107ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\107ב\\107ב_equirectangular.png"
+    },
+    {
+      "id": "p012",
+      "spot": "108",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\108\\108_equirectangular.png"
+    },
+    {
+      "id": "p013",
+      "spot": "109",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\109\\109_equirectangular.png"
+    },
+    {
+      "id": "p014",
+      "spot": "11",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\11\\11_equirectangular.png"
+    },
+    {
+      "id": "p015",
+      "spot": "110",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\110\\110_equirectangular.png"
+    },
+    {
+      "id": "p016",
+      "spot": "111",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\111\\111_equirectangular.png"
+    },
+    {
+      "id": "p017",
+      "spot": "112",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\112\\112_equirectangular.png"
+    },
+    {
+      "id": "p018",
+      "spot": "113",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\113\\113_equirectangular.png"
+    },
+    {
+      "id": "p019",
+      "spot": "114",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\114\\114_equirectangular.png"
+    },
+    {
+      "id": "p020",
+      "spot": "115",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\115\\115_equirectangular.png"
+    },
+    {
+      "id": "p021",
+      "spot": "116",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\116\\116_equirectangular.png"
+    },
+    {
+      "id": "p022",
+      "spot": "117",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\117\\117_equirectangular.png"
+    },
+    {
+      "id": "p023",
+      "spot": "118",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\118\\118_equirectangular.png"
+    },
+    {
+      "id": "p024",
+      "spot": "119",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\119\\119_equirectangular.png"
+    },
+    {
+      "id": "p025",
+      "spot": "11ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\11ב\\11ב_equirectangular.png"
+    },
+    {
+      "id": "p026",
+      "spot": "12",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\12\\12_equirectangular.png"
+    },
+    {
+      "id": "p027",
+      "spot": "120",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\120\\120_equirectangular.png"
+    },
+    {
+      "id": "p028",
+      "spot": "121",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\121\\121_equirectangular.png"
+    },
+    {
+      "id": "p029",
+      "spot": "122",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\122\\122_equirectangular.png"
+    },
+    {
+      "id": "p030",
+      "spot": "123",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\123\\123_equirectangular.png"
+    },
+    {
+      "id": "p031",
+      "spot": "124",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\124\\124_equirectangular.png"
+    },
+    {
+      "id": "p032",
+      "spot": "125",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\125\\125_equirectangular.png"
+    },
+    {
+      "id": "p033",
+      "spot": "125ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\125ב\\125ב_equirectangular.png"
+    },
+    {
+      "id": "p034",
+      "spot": "126",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\126\\126_equirectangular.png"
+    },
+    {
+      "id": "p035",
+      "spot": "126ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\126ב\\126ב_equirectangular.png"
+    },
+    {
+      "id": "p036",
+      "spot": "127",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\127\\127_equirectangular.png"
+    },
+    {
+      "id": "p037",
+      "spot": "127ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\127ב\\127ב_equirectangular.png"
+    },
+    {
+      "id": "p038",
+      "spot": "128",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\128\\128_equirectangular.png"
+    },
+    {
+      "id": "p039",
+      "spot": "128ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\128ב\\128ב_equirectangular.png"
+    },
+    {
+      "id": "p040",
+      "spot": "129",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\129\\129_equirectangular.png"
+    },
+    {
+      "id": "p041",
+      "spot": "129ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\129ב\\129ב_equirectangular.png"
+    },
+    {
+      "id": "p042",
+      "spot": "13",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\13\\13_equirectangular.png"
+    },
+    {
+      "id": "p043",
+      "spot": "130",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\130\\130_equirectangular.png"
+    },
+    {
+      "id": "p044",
+      "spot": "130ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\130ב\\130ב_equirectangular.png"
+    },
+    {
+      "id": "p045",
+      "spot": "131",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\131\\131_equirectangular.png"
+    },
+    {
+      "id": "p046",
+      "spot": "132",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\132\\132_equirectangular.png"
+    },
+    {
+      "id": "p047",
+      "spot": "133",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\133\\133_equirectangular.png"
+    },
+    {
+      "id": "p048",
+      "spot": "134",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\134\\134_equirectangular.png"
+    },
+    {
+      "id": "p049",
+      "spot": "135",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\135\\135_equirectangular.png"
+    },
+    {
+      "id": "p050",
+      "spot": "14",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\14\\14_equirectangular.png"
+    },
+    {
+      "id": "p051",
+      "spot": "140",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\140\\140_equirectangular.png"
+    },
+    {
+      "id": "p052",
+      "spot": "143",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\143\\143_equirectangular.png"
+    },
+    {
+      "id": "p053",
+      "spot": "15",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\15\\15_equirectangular.png"
+    },
+    {
+      "id": "p054",
+      "spot": "16",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\16\\16_equirectangular.png"
+    },
+    {
+      "id": "p055",
+      "spot": "17",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\17\\17_equirectangular.png"
+    },
+    {
+      "id": "p056",
+      "spot": "18",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\18\\18_equirectangular.png"
+    },
+    {
+      "id": "p057",
+      "spot": "19",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\19\\19_equirectangular.png"
+    },
+    {
+      "id": "p058",
+      "spot": "2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\2\\2_equirectangular.png"
+    },
+    {
+      "id": "p059",
+      "spot": "20",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\20\\20_equirectangular.png"
+    },
+    {
+      "id": "p060",
+      "spot": "21",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\21\\21_equirectangular.png"
+    },
+    {
+      "id": "p061",
+      "spot": "21ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\21ב\\21ב_equirectangular.png"
+    },
+    {
+      "id": "p062",
+      "spot": "25",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\25\\25_equirectangular.png"
+    },
+    {
+      "id": "p063",
+      "spot": "3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\3\\3_equirectangular.png"
+    },
+    {
+      "id": "p064",
+      "spot": "4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\4\\4_equirectangular.png"
+    },
+    {
+      "id": "p065",
+      "spot": "5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\5\\5_equirectangular.png"
+    },
+    {
+      "id": "p066",
+      "spot": "56",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\56\\56_equirectangular.png"
+    },
+    {
+      "id": "p067",
+      "spot": "57",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\57\\57_equirectangular.png"
+    },
+    {
+      "id": "p068",
+      "spot": "6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\6\\6_equirectangular.png"
+    },
+    {
+      "id": "p069",
+      "spot": "60",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\60\\60_equirectangular.png"
+    },
+    {
+      "id": "p070",
+      "spot": "61",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\61\\61_equirectangular.png"
+    },
+    {
+      "id": "p071",
+      "spot": "62",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\62\\62_equirectangular.png"
+    },
+    {
+      "id": "p072",
+      "spot": "63",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\63\\63_equirectangular.png"
+    },
+    {
+      "id": "p073",
+      "spot": "64",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\64\\64_equirectangular.png"
+    },
+    {
+      "id": "p074",
+      "spot": "65",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\65\\65_equirectangular.png"
+    },
+    {
+      "id": "p075",
+      "spot": "66",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\66\\66_equirectangular.png"
+    },
+    {
+      "id": "p076",
+      "spot": "67",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\67\\67_equirectangular.png"
+    },
+    {
+      "id": "p077",
+      "spot": "68",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\68\\68_equirectangular.png"
+    },
+    {
+      "id": "p078",
+      "spot": "69",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\69\\69_equirectangular.png"
+    },
+    {
+      "id": "p079",
+      "spot": "7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\7\\7_equirectangular.png"
+    },
+    {
+      "id": "p080",
+      "spot": "70",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\70\\70_equirectangular.png"
+    },
+    {
+      "id": "p081",
+      "spot": "71",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\71\\71_equirectangular.png"
+    },
+    {
+      "id": "p082",
+      "spot": "72",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\72\\72_equirectangular.png"
+    },
+    {
+      "id": "p083",
+      "spot": "73",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\73\\73_equirectangular.png"
+    },
+    {
+      "id": "p084",
+      "spot": "74",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\74\\74_equirectangular.png"
+    },
+    {
+      "id": "p085",
+      "spot": "75",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\75\\75_equirectangular.png"
+    },
+    {
+      "id": "p086",
+      "spot": "75ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\75ב\\75ב_equirectangular.png"
+    },
+    {
+      "id": "p087",
+      "spot": "76",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\76\\76_equirectangular.png"
+    },
+    {
+      "id": "p088",
+      "spot": "77",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\77\\77_equirectangular.png"
+    },
+    {
+      "id": "p089",
+      "spot": "78",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\78\\78_equirectangular.png"
+    },
+    {
+      "id": "p090",
+      "spot": "79",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\79\\79_equirectangular.png"
+    },
+    {
+      "id": "p091",
+      "spot": "8",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\8\\8_equirectangular.png"
+    },
+    {
+      "id": "p092",
+      "spot": "81",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\81\\81_equirectangular.png"
+    },
+    {
+      "id": "p093",
+      "spot": "82",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\82\\82_equirectangular.png"
+    },
+    {
+      "id": "p094",
+      "spot": "83",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\83\\83_equirectangular.png"
+    },
+    {
+      "id": "p095",
+      "spot": "84",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\84\\84_equirectangular.png"
+    },
+    {
+      "id": "p096",
+      "spot": "85",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\85\\85_equirectangular.png"
+    },
+    {
+      "id": "p097",
+      "spot": "86",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\86\\86_equirectangular.png"
+    },
+    {
+      "id": "p098",
+      "spot": "87",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\87\\87_equirectangular.png"
+    },
+    {
+      "id": "p099",
+      "spot": "88",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\88\\88_equirectangular.png"
+    },
+    {
+      "id": "p100",
+      "spot": "89",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\89\\89_equirectangular.png"
+    },
+    {
+      "id": "p101",
+      "spot": "9",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\9\\9_equirectangular.png"
+    },
+    {
+      "id": "p102",
+      "spot": "90",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\90\\90_equirectangular.png"
+    },
+    {
+      "id": "p103",
+      "spot": "91",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\91\\91_equirectangular.png"
+    },
+    {
+      "id": "p104",
+      "spot": "92",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\92\\92_equirectangular.png"
+    },
+    {
+      "id": "p105",
+      "spot": "93",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\93\\93_equirectangular.png"
+    },
+    {
+      "id": "p106",
+      "spot": "94",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\94\\94_equirectangular.png"
+    },
+    {
+      "id": "p107",
+      "spot": "95",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\95\\95_equirectangular.png"
+    },
+    {
+      "id": "p108",
+      "spot": "96",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\96\\96_equirectangular.png"
+    },
+    {
+      "id": "p109",
+      "spot": "97",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\97\\97_equirectangular.png"
+    },
+    {
+      "id": "p110",
+      "spot": "97ב",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\97ב\\97ב_equirectangular.png"
+    },
+    {
+      "id": "p111",
+      "spot": "98",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\98\\98_equirectangular.png"
+    },
+    {
+      "id": "p112",
+      "spot": "99",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\99\\99_equirectangular.png"
+    },
+    {
+      "id": "p113",
+      "spot": "A1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\A1\\A1_equirectangular.png"
+    },
+    {
+      "id": "p114",
+      "spot": "A2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\A2\\A2_equirectangular.png"
+    },
+    {
+      "id": "p115",
+      "spot": "A3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\A3\\A3_equirectangular.png"
+    },
+    {
+      "id": "p116",
+      "spot": "A4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\A4\\A4_equirectangular.png"
+    },
+    {
+      "id": "p117",
+      "spot": "A5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\A5\\A5_equirectangular.png"
+    },
+    {
+      "id": "p118",
+      "spot": "A6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\A6\\A6_equirectangular.png"
+    },
+    {
+      "id": "p119",
+      "spot": "A7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\A7\\A7_equirectangular.png"
+    },
+    {
+      "id": "p120",
+      "spot": "B1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\B1\\B1_equirectangular.png"
+    },
+    {
+      "id": "p121",
+      "spot": "B10",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\B10\\B10_equirectangular.png"
+    },
+    {
+      "id": "p122",
+      "spot": "B2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\B2\\B2_equirectangular.png"
+    },
+    {
+      "id": "p123",
+      "spot": "B3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\B3\\B3_equirectangular.png"
+    },
+    {
+      "id": "p124",
+      "spot": "B4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\B4\\B4_equirectangular.png"
+    },
+    {
+      "id": "p125",
+      "spot": "B5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\B5\\B5_equirectangular.png"
+    },
+    {
+      "id": "p126",
+      "spot": "B6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\B6\\B6_equirectangular.png"
+    },
+    {
+      "id": "p127",
+      "spot": "B7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\B7\\B7_equirectangular.png"
+    },
+    {
+      "id": "p128",
+      "spot": "B9",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\B9\\B9_equirectangular.png"
+    },
+    {
+      "id": "p129",
+      "spot": "C1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\C1\\C1_equirectangular.png"
+    },
+    {
+      "id": "p130",
+      "spot": "C2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\C2\\C2_equirectangular.png"
+    },
+    {
+      "id": "p131",
+      "spot": "C3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\C3\\C3_equirectangular.png"
+    },
+    {
+      "id": "p132",
+      "spot": "C4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\C4\\C4_equirectangular.png"
+    },
+    {
+      "id": "p133",
+      "spot": "C5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\C5\\C5_equirectangular.png"
+    },
+    {
+      "id": "p134",
+      "spot": "D1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\D1\\D1_equirectangular.png"
+    },
+    {
+      "id": "p135",
+      "spot": "D2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\D2\\D2_equirectangular.png"
+    },
+    {
+      "id": "p136",
+      "spot": "D3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\D3\\D3_equirectangular.png"
+    },
+    {
+      "id": "p137",
+      "spot": "D4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\D4\\D4_equirectangular.png"
+    },
+    {
+      "id": "p138",
+      "spot": "D5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\D5\\D5_equirectangular.png"
+    },
+    {
+      "id": "p139",
+      "spot": "D6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\D6\\D6_equirectangular.png"
+    },
+    {
+      "id": "p140",
+      "spot": "D7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\D7\\D7_equirectangular.png"
+    },
+    {
+      "id": "p141",
+      "spot": "D8",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\D8\\D8_equirectangular.png"
+    },
+    {
+      "id": "p142",
+      "spot": "D9",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\D9\\D9_equirectangular.png"
+    },
+    {
+      "id": "p143",
+      "spot": "E1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\E1\\E1_equirectangular.png"
+    },
+    {
+      "id": "p144",
+      "spot": "E2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\E2\\E2_equirectangular.png"
+    },
+    {
+      "id": "p145",
+      "spot": "E3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\E3\\E3_equirectangular.png"
+    },
+    {
+      "id": "p146",
+      "spot": "E3 LIGHTING",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\E3 LIGHTING\\E3 LIGHTING_equirectangular.png"
+    },
+    {
+      "id": "p147",
+      "spot": "E4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\E4\\E4_equirectangular.png"
+    },
+    {
+      "id": "p148",
+      "spot": "E5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\E5\\E5_equirectangular.png"
+    },
+    {
+      "id": "p149",
+      "spot": "E5 LIGHTING",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\E5 LIGHTING\\E5 LIGHTING_equirectangular.png"
+    },
+    {
+      "id": "p150",
+      "spot": "E6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\E6\\E6_equirectangular.png"
+    },
+    {
+      "id": "p151",
+      "spot": "E6 LIGHTING",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\E6 LIGHTING\\E6 LIGHTING_equirectangular.png"
+    },
+    {
+      "id": "p152",
+      "spot": "F1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\F1\\F1_equirectangular.png"
+    },
+    {
+      "id": "p153",
+      "spot": "F2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\F2\\F2_equirectangular.png"
+    },
+    {
+      "id": "p154",
+      "spot": "G1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\G1\\G1_equirectangular.png"
+    },
+    {
+      "id": "p155",
+      "spot": "G2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\G2\\G2_equirectangular.png"
+    },
+    {
+      "id": "p156",
+      "spot": "G3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\G3\\G3_equirectangular.png"
+    },
+    {
+      "id": "p157",
+      "spot": "G4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\G4\\G4_equirectangular.png"
+    },
+    {
+      "id": "p158",
+      "spot": "G5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\G5\\G5_equirectangular.png"
+    },
+    {
+      "id": "p159",
+      "spot": "H1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\H1\\H1_equirectangular.png"
+    },
+    {
+      "id": "p160",
+      "spot": "H2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\H2\\H2_equirectangular.png"
+    },
+    {
+      "id": "p161",
+      "spot": "H3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\H3\\H3_equirectangular.png"
+    },
+    {
+      "id": "p162",
+      "spot": "H4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\H4\\H4_equirectangular.png"
+    },
+    {
+      "id": "p163",
+      "spot": "H4 SITTUNG",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\H4 SITTUNG\\H4 SITTUNG_equirectangular.png"
+    },
+    {
+      "id": "p164",
+      "spot": "H5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\H5\\H5_equirectangular.png"
+    },
+    {
+      "id": "p165",
+      "spot": "H6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\H6\\H6_equirectangular.png"
+    },
+    {
+      "id": "p166",
+      "spot": "H7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\H7\\H7_equirectangular.png"
+    },
+    {
+      "id": "p167",
+      "spot": "I1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\I1\\I1_equirectangular.png"
+    },
+    {
+      "id": "p168",
+      "spot": "I10",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\I10\\I10_equirectangular.png"
+    },
+    {
+      "id": "p169",
+      "spot": "I2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\I2\\I2_equirectangular.png"
+    },
+    {
+      "id": "p170",
+      "spot": "I3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\I3\\I3_equirectangular.png"
+    },
+    {
+      "id": "p171",
+      "spot": "I4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\I4\\I4_equirectangular.png"
+    },
+    {
+      "id": "p172",
+      "spot": "I5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\I5\\I5_equirectangular.png"
+    },
+    {
+      "id": "p173",
+      "spot": "I6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\I6\\I6_equirectangular.png"
+    },
+    {
+      "id": "p174",
+      "spot": "I7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\I7\\I7_equirectangular.png"
+    },
+    {
+      "id": "p175",
+      "spot": "I8",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\I8\\I8_equirectangular.png"
+    },
+    {
+      "id": "p176",
+      "spot": "I9",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\I9\\I9_equirectangular.png"
+    },
+    {
+      "id": "p177",
+      "spot": "J1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J1\\J1_equirectangular.png"
+    },
+    {
+      "id": "p178",
+      "spot": "J10",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J10\\J10_equirectangular.png"
+    },
+    {
+      "id": "p179",
+      "spot": "J11",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J11\\J11_equirectangular.png"
+    },
+    {
+      "id": "p180",
+      "spot": "J12",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J12\\J12_equirectangular.png"
+    },
+    {
+      "id": "p181",
+      "spot": "J2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J2\\J2_equirectangular.png"
+    },
+    {
+      "id": "p182",
+      "spot": "J3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J3\\J3_equirectangular.png"
+    },
+    {
+      "id": "p183",
+      "spot": "J4 SITTING",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J4 SITTING\\J4 SITTING_equirectangular.png"
+    },
+    {
+      "id": "p184",
+      "spot": "J5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J5\\J5_equirectangular.png"
+    },
+    {
+      "id": "p185",
+      "spot": "J6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J6\\J6_equirectangular.png"
+    },
+    {
+      "id": "p186",
+      "spot": "J7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J7\\J7_equirectangular.png"
+    },
+    {
+      "id": "p187",
+      "spot": "J8",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J8\\J8_equirectangular.png"
+    },
+    {
+      "id": "p188",
+      "spot": "J9",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\J9\\J9_equirectangular.png"
+    },
+    {
+      "id": "p189",
+      "spot": "K1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\K1\\K1_equirectangular.png"
+    },
+    {
+      "id": "p190",
+      "spot": "K2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\K2\\K2_equirectangular.png"
+    },
+    {
+      "id": "p191",
+      "spot": "K3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\K3\\K3_equirectangular.png"
+    },
+    {
+      "id": "p192",
+      "spot": "K4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\K4\\K4_equirectangular.png"
+    },
+    {
+      "id": "p193",
+      "spot": "K5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\K5\\K5_equirectangular.png"
+    },
+    {
+      "id": "p194",
+      "spot": "L1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L1\\L1_equirectangular.png"
+    },
+    {
+      "id": "p195",
+      "spot": "L10",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L10\\L10_equirectangular.png"
+    },
+    {
+      "id": "p196",
+      "spot": "L11",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L11\\L11_equirectangular.png"
+    },
+    {
+      "id": "p197",
+      "spot": "L2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L2\\L2_equirectangular.png"
+    },
+    {
+      "id": "p198",
+      "spot": "L3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L3\\L3_equirectangular.png"
+    },
+    {
+      "id": "p199",
+      "spot": "L4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L4\\L4_equirectangular.png"
+    },
+    {
+      "id": "p200",
+      "spot": "L5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L5\\L5_equirectangular.png"
+    },
+    {
+      "id": "p201",
+      "spot": "L6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L6\\L6_equirectangular.png"
+    },
+    {
+      "id": "p202",
+      "spot": "L7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L7\\L7_equirectangular.png"
+    },
+    {
+      "id": "p203",
+      "spot": "L8",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L8\\L8_equirectangular.png"
+    },
+    {
+      "id": "p204",
+      "spot": "L9",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\L9\\L9_equirectangular.png"
+    },
+    {
+      "id": "p205",
+      "spot": "M1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\M1\\M1_equirectangular.png"
+    },
+    {
+      "id": "p206",
+      "spot": "M2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\M2\\M2_equirectangular.png"
+    },
+    {
+      "id": "p207",
+      "spot": "M3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\M3\\M3_equirectangular.png"
+    },
+    {
+      "id": "p208",
+      "spot": "N1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\N1\\N1_equirectangular.png"
+    },
+    {
+      "id": "p209",
+      "spot": "N2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\N2\\N2_equirectangular.png"
+    },
+    {
+      "id": "p210",
+      "spot": "N3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\N3\\N3_equirectangular.png"
+    },
+    {
+      "id": "p211",
+      "spot": "N4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\N4\\N4_equirectangular.png"
+    },
+    {
+      "id": "p212",
+      "spot": "N5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\N5\\N5_equirectangular.png"
+    },
+    {
+      "id": "p213",
+      "spot": "O1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\O1\\O1_equirectangular.png"
+    },
+    {
+      "id": "p214",
+      "spot": "O2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\O2\\O2_equirectangular.png"
+    },
+    {
+      "id": "p215",
+      "spot": "O3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\O3\\O3_equirectangular.png"
+    },
+    {
+      "id": "p216",
+      "spot": "O4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\O4\\O4_equirectangular.png"
+    },
+    {
+      "id": "p217",
+      "spot": "O5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\O5\\O5_equirectangular.png"
+    },
+    {
+      "id": "p218",
+      "spot": "O6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\O6\\O6_equirectangular.png"
+    },
+    {
+      "id": "p219",
+      "spot": "O7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\O7\\O7_equirectangular.png"
+    },
+    {
+      "id": "p220",
+      "spot": "O8",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\O8\\O8_equirectangular.png"
+    },
+    {
+      "id": "p221",
+      "spot": "P1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\P1\\P1_equirectangular.png"
+    },
+    {
+      "id": "p222",
+      "spot": "א1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\א1\\א1_equirectangular.png"
+    },
+    {
+      "id": "p223",
+      "spot": "א2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\א2\\א2_equirectangular.png"
+    },
+    {
+      "id": "p224",
+      "spot": "א3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\א3\\א3_equirectangular.png"
+    },
+    {
+      "id": "p225",
+      "spot": "א4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\א4\\א4_equirectangular.png"
+    },
+    {
+      "id": "p226",
+      "spot": "ב1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ב1\\ב1_equirectangular.png"
+    },
+    {
+      "id": "p227",
+      "spot": "ב2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ב2\\ב2_equirectangular.png"
+    },
+    {
+      "id": "p228",
+      "spot": "ב3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ב3\\ב3_equirectangular.png"
+    },
+    {
+      "id": "p229",
+      "spot": "ב4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ב4\\ב4_equirectangular.png"
+    },
+    {
+      "id": "p230",
+      "spot": "ב5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ב5\\ב5_equirectangular.png"
+    },
+    {
+      "id": "p231",
+      "spot": "ב6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ב6\\ב6_equirectangular.png"
+    },
+    {
+      "id": "p232",
+      "spot": "ב7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ב7\\ב7_equirectangular.png"
+    },
+    {
+      "id": "p233",
+      "spot": "ב8",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ב8\\ב8_equirectangular.png"
+    },
+    {
+      "id": "p234",
+      "spot": "ג1",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ג1\\ג1_equirectangular.png"
+    },
+    {
+      "id": "p235",
+      "spot": "ג10",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ג10\\ג10_equirectangular.png"
+    },
+    {
+      "id": "p236",
+      "spot": "ג2",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ג2\\ג2_equirectangular.png"
+    },
+    {
+      "id": "p237",
+      "spot": "ג3",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ג3\\ג3_equirectangular.png"
+    },
+    {
+      "id": "p238",
+      "spot": "ג4",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ג4\\ג4_equirectangular.png"
+    },
+    {
+      "id": "p239",
+      "spot": "ג5",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ג5\\ג5_equirectangular.png"
+    },
+    {
+      "id": "p240",
+      "spot": "ג6",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ג6\\ג6_equirectangular.png"
+    },
+    {
+      "id": "p241",
+      "spot": "ג7",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ג7\\ג7_equirectangular.png"
+    },
+    {
+      "id": "p242",
+      "spot": "ג8",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ג8\\ג8_equirectangular.png"
+    },
+    {
+      "id": "p243",
+      "spot": "ג9",
+      "direction": "pano",
+      "file": "data\\images\\views_v2\\ג9\\ג9_equirectangular.png"
+    }
+  ]
+}

@@ -1,0 +1,2373 @@
+{
+  "model": "equidistant dual fisheye (converter.js) + backRoll + backGain",
+  "param_units": "fisheyeFov/backRoll in degrees, offsets in source-image pixels",
+  "shared": {
+    "fisheyeFov": 201.619,
+    "frontOffsetX": 0.05,
+    "frontOffsetY": 2.925,
+    "backOffsetX": 4.112,
+    "backOffsetY": -1.152,
+    "backRoll": -0.786
+  },
+  "images": {
+    "A1.jpg": {
+      "fisheyeFov": 200.963,
+      "frontOffsetX": 5.295,
+      "frontOffsetY": 3.662,
+      "backOffsetX": 9.348,
+      "backOffsetY": -7.701,
+      "backRoll": -0.149,
+      "backGain": [
+        0.9726974964141846,
+        0.9921098351478577,
+        0.9867572784423828
+      ],
+      "seamError": {
+        "default": 0.1257,
+        "shared": 0.1092,
+        "fitted": 0.0814
+      }
+    },
+    "A2.jpg": {
+      "fisheyeFov": 201.341,
+      "frontOffsetX": 1.54,
+      "frontOffsetY": 2.215,
+      "backOffsetX": 5.176,
+      "backOffsetY": -3.119,
+      "backRoll": -0.636,
+      "backGain": [
+        0.9830815196037292,
+        0.9997966289520264,
+        1.0024398565292358
+      ],
+      "seamError": {
+        "default": 0.3541,
+        "shared": 0.1314,
+        "fitted": 0.1165
+      }
+    },
+    "A3.jpg": {
+      "fisheyeFov": 201.47,
+      "frontOffsetX": 3.519,
+      "frontOffsetY": 1.483,
+      "backOffsetX": 6.753,
+      "backOffsetY": -5.554,
+      "backRoll": -0.471,
+      "backGain": [
+        0.9970442652702332,
+        0.9983494877815247,
+        0.9850365519523621
+      ],
+      "seamError": {
+        "default": 0.2214,
+        "shared": 0.1517,
+        "fitted": 0.1174
+      }
+    },
+    "A4.jpg": {
+      "fisheyeFov": 201.57,
+      "frontOffsetX": -0.979,
+      "frontOffsetY": 0.235,
+      "backOffsetX": 4.035,
+      "backOffsetY": -4.411,
+      "backRoll": -0.821,
+      "backGain": [
+        1.0054218769073486,
+        1.0121649503707886,
+        1.0189865827560425
+      ],
+      "seamError": {
+        "default": 0.2358,
+        "shared": 0.1079,
+        "fitted": 0.0894
+      }
+    },
+    "A5.jpg": {
+      "fisheyeFov": 200.74,
+      "frontOffsetX": 1.752,
+      "frontOffsetY": 0.734,
+      "backOffsetX": 1.566,
+      "backOffsetY": -2.783,
+      "backRoll": -0.725,
+      "backGain": [
+        0.9846153855323792,
+        0.9956432580947876,
+        0.9964104294776917
+      ],
+      "seamError": {
+        "default": 0.1202,
+        "shared": 0.1027,
+        "fitted": 0.0804
+      }
+    },
+    "A6.jpg": {
+      "fisheyeFov": 200.94,
+      "frontOffsetX": 0.598,
+      "frontOffsetY": 3.359,
+      "backOffsetX": 3.27,
+      "backOffsetY": -1.628,
+      "backRoll": -0.832,
+      "backGain": [
+        1.1202137470245361,
+        1.1466666460037231,
+        1.144916296005249
+      ],
+      "seamError": {
+        "default": 0.0702,
+        "shared": 0.05,
+        "fitted": 0.045
+      }
+    },
+    "A7.jpg": {
+      "fisheyeFov": 200.256,
+      "frontOffsetX": -0.355,
+      "frontOffsetY": -3.887,
+      "backOffsetX": 6.254,
+      "backOffsetY": -8.78,
+      "backRoll": -0.945,
+      "backGain": [
+        1.025148630142212,
+        1.1498305797576904,
+        1.255307912826538
+      ],
+      "seamError": {
+        "default": 0.1528,
+        "shared": 0.0934,
+        "fitted": 0.0798
+      }
+    },
+    "B1.jpg": {
+      "fisheyeFov": 202.018,
+      "frontOffsetX": 2.985,
+      "frontOffsetY": 0.427,
+      "backOffsetX": 2.989,
+      "backOffsetY": -1.771,
+      "backRoll": -0.994,
+      "backGain": [
+        0.8797381520271301,
+        0.9917041659355164,
+        1.3366228342056274
+      ],
+      "seamError": {
+        "default": 0.2633,
+        "shared": 0.1708,
+        "fitted": 0.118
+      }
+    },
+    "B10.jpg": {
+      "fisheyeFov": 201.47,
+      "frontOffsetX": 0.376,
+      "frontOffsetY": 3.121,
+      "backOffsetX": 3.829,
+      "backOffsetY": -0.568,
+      "backRoll": -0.835,
+      "backGain": [
+        1.0376555919647217,
+        1.0907189846038818,
+        1.138745903968811
+      ],
+      "seamError": {
+        "default": 0.3084,
+        "shared": 0.1431,
+        "fitted": 0.1394
+      }
+    },
+    "B2.jpg": {
+      "fisheyeFov": 201.552,
+      "frontOffsetX": 1.2,
+      "frontOffsetY": 3.044,
+      "backOffsetX": 3.549,
+      "backOffsetY": -1.482,
+      "backRoll": -0.836,
+      "backGain": [
+        1.0032485723495483,
+        1.0040098428726196,
+        0.9992479681968689
+      ],
+      "seamError": {
+        "default": 0.1332,
+        "shared": 0.0559,
+        "fitted": 0.0521
+      }
+    },
+    "B3.jpg": {
+      "fisheyeFov": 201.386,
+      "frontOffsetX": 0.131,
+      "frontOffsetY": 3.186,
+      "backOffsetX": 3.851,
+      "backOffsetY": -0.861,
+      "backRoll": -0.827,
+      "backGain": [
+        1.0035110712051392,
+        1.0030310153961182,
+        1.0140328407287598
+      ],
+      "seamError": {
+        "default": 0.1175,
+        "shared": 0.0364,
+        "fitted": 0.0344
+      }
+    },
+    "B4.jpg": {
+      "fisheyeFov": 201.66,
+      "frontOffsetX": 1.066,
+      "frontOffsetY": 2.457,
+      "backOffsetX": 3.958,
+      "backOffsetY": -1.777,
+      "backRoll": -0.757,
+      "backGain": [
+        0.994812548160553,
+        0.9396378993988037,
+        0.9089405536651611
+      ],
+      "seamError": {
+        "default": 0.1692,
+        "shared": 0.0628,
+        "fitted": 0.0576
+      }
+    },
+    "B5.jpg": {
+      "fisheyeFov": 201.573,
+      "frontOffsetX": -0.21,
+      "frontOffsetY": 3.174,
+      "backOffsetX": 4.075,
+      "backOffsetY": -0.878,
+      "backRoll": -0.825,
+      "backGain": [
+        0.9996393918991089,
+        1.0335739850997925,
+        1.033778190612793
+      ],
+      "seamError": {
+        "default": 0.1309,
+        "shared": 0.0432,
+        "fitted": 0.0426
+      }
+    },
+    "B6.jpg": {
+      "fisheyeFov": 201.581,
+      "frontOffsetX": 0.684,
+      "frontOffsetY": 3.103,
+      "backOffsetX": 3.988,
+      "backOffsetY": -1.229,
+      "backRoll": -0.771,
+      "backGain": [
+        1.0449886322021484,
+        1.0285427570343018,
+        1.062474250793457
+      ],
+      "seamError": {
+        "default": 0.1766,
+        "shared": 0.0812,
+        "fitted": 0.0796
+      }
+    },
+    "B7.jpg": {
+      "fisheyeFov": 201.687,
+      "frontOffsetX": 0.373,
+      "frontOffsetY": 1.521,
+      "backOffsetX": 3.296,
+      "backOffsetY": -2.901,
+      "backRoll": -0.885,
+      "backGain": [
+        1.0293482542037964,
+        1.0439261198043823,
+        1.0690909624099731
+      ],
+      "seamError": {
+        "default": 0.1329,
+        "shared": 0.0942,
+        "fitted": 0.0867
+      }
+    },
+    "B9.jpg": {
+      "fisheyeFov": 201.469,
+      "frontOffsetX": 0.811,
+      "frontOffsetY": 2.871,
+      "backOffsetX": 3.765,
+      "backOffsetY": -1.598,
+      "backRoll": -0.81,
+      "backGain": [
+        1.0367106199264526,
+        1.053676962852478,
+        1.099557638168335
+      ],
+      "seamError": {
+        "default": 0.2064,
+        "shared": 0.1569,
+        "fitted": 0.1523
+      }
+    },
+    "C1.jpg": {
+      "fisheyeFov": 201.934,
+      "frontOffsetX": 3.027,
+      "frontOffsetY": 1.431,
+      "backOffsetX": 7.901,
+      "backOffsetY": -1.939,
+      "backRoll": -0.883,
+      "backGain": [
+        0.995932400226593,
+        1.0014010667800903,
+        0.9994927048683167
+      ],
+      "seamError": {
+        "default": 0.2078,
+        "shared": 0.1246,
+        "fitted": 0.1139
+      }
+    },
+    "C2.jpg": {
+      "fisheyeFov": 204.494,
+      "frontOffsetX": -0.016,
+      "frontOffsetY": -3.414,
+      "backOffsetX": 6.856,
+      "backOffsetY": -7.416,
+      "backRoll": -0.696,
+      "backGain": [
+        0.9960614442825317,
+        1.018093228340149,
+        1.0003877878189087
+      ],
+      "seamError": {
+        "default": 0.0996,
+        "shared": 0.0526,
+        "fitted": 0.0314
+      }
+    },
+    "C3.jpg": {
+      "fisheyeFov": 202.496,
+      "frontOffsetX": 5.197,
+      "frontOffsetY": 0.665,
+      "backOffsetX": 3.459,
+      "backOffsetY": -3.469,
+      "backRoll": -0.822,
+      "backGain": [
+        0.9859876036643982,
+        1.004197359085083,
+        1.0051435232162476
+      ],
+      "seamError": {
+        "default": 0.1766,
+        "shared": 0.09,
+        "fitted": 0.071
+      }
+    },
+    "C4.jpg": {
+      "fisheyeFov": 201.522,
+      "frontOffsetX": 3.296,
+      "frontOffsetY": -2.847,
+      "backOffsetX": 5.994,
+      "backOffsetY": -6.293,
+      "backRoll": -0.976,
+      "backGain": [
+        0.9890081286430359,
+        1.0023622512817383,
+        1.0078125
+      ],
+      "seamError": {
+        "default": 0.2146,
+        "shared": 0.0987,
+        "fitted": 0.0789
+      }
+    },
+    "C5.jpg": {
+      "fisheyeFov": 201.758,
+      "frontOffsetX": -0.161,
+      "frontOffsetY": 3.519,
+      "backOffsetX": 2.532,
+      "backOffsetY": -0.615,
+      "backRoll": -0.778,
+      "backGain": [
+        1.0047310590744019,
+        1.0300127267837524,
+        1.0209922790527344
+      ],
+      "seamError": {
+        "default": 0.1924,
+        "shared": 0.0859,
+        "fitted": 0.0799
+      }
+    },
+    "D1.jpg": {
+      "fisheyeFov": 201.523,
+      "frontOffsetX": 0.068,
+      "frontOffsetY": 2.931,
+      "backOffsetX": 4.118,
+      "backOffsetY": -1.149,
+      "backRoll": -0.786,
+      "backGain": [
+        0.9931337237358093,
+        1.0089131593704224,
+        1.0024737119674683
+      ],
+      "seamError": {
+        "default": 0.0636,
+        "shared": 0.0295,
+        "fitted": 0.0294
+      }
+    },
+    "D2.jpg": {
+      "fisheyeFov": 201.918,
+      "frontOffsetX": 0.197,
+      "frontOffsetY": 3.878,
+      "backOffsetX": 2.928,
+      "backOffsetY": -0.281,
+      "backRoll": -0.798,
+      "backGain": [
+        0.9831367135047913,
+        0.9996621012687683,
+        1.0094393491744995
+      ],
+      "seamError": {
+        "default": 0.166,
+        "shared": 0.0511,
+        "fitted": 0.0475
+      }
+    },
+    "D3.jpg": {
+      "fisheyeFov": 201.755,
+      "frontOffsetX": 0.41,
+      "frontOffsetY": 3.14,
+      "backOffsetX": 3.3,
+      "backOffsetY": -0.936,
+      "backRoll": -0.789,
+      "backGain": [
+        0.9921276569366455,
+        0.9726911187171936,
+        0.9679441452026367
+      ],
+      "seamError": {
+        "default": 0.1192,
+        "shared": 0.0485,
+        "fitted": 0.0449
+      }
+    },
+    "D4.jpg": {
+      "fisheyeFov": 201.906,
+      "frontOffsetX": -0.034,
+      "frontOffsetY": 3.277,
+      "backOffsetX": 3.218,
+      "backOffsetY": -0.733,
+      "backRoll": -0.763,
+      "backGain": [
+        0.9813705682754517,
+        0.9778361320495605,
+        0.966926097869873
+      ],
+      "seamError": {
+        "default": 0.2129,
+        "shared": 0.0515,
+        "fitted": 0.046
+      }
+    },
+    "D5.jpg": {
+      "fisheyeFov": 201.773,
+      "frontOffsetX": 0.833,
+      "frontOffsetY": 3.392,
+      "backOffsetX": 3.935,
+      "backOffsetY": -0.844,
+      "backRoll": -0.866,
+      "backGain": [
+        0.9865055680274963,
+        0.9739740490913391,
+        0.9686473608016968
+      ],
+      "seamError": {
+        "default": 0.1062,
+        "shared": 0.0445,
+        "fitted": 0.0408
+      }
+    },
+    "D6.jpg": {
+      "fisheyeFov": 201.651,
+      "frontOffsetX": 1.322,
+      "frontOffsetY": 2.412,
+      "backOffsetX": 3.947,
+      "backOffsetY": -1.49,
+      "backRoll": -0.872,
+      "backGain": [
+        1.0042179822921753,
+        1.0229209661483765,
+        1.0355749130249023
+      ],
+      "seamError": {
+        "default": 0.1231,
+        "shared": 0.062,
+        "fitted": 0.0576
+      }
+    },
+    "D7.jpg": {
+      "fisheyeFov": 201.776,
+      "frontOffsetX": -0.323,
+      "frontOffsetY": 2.135,
+      "backOffsetX": 1.939,
+      "backOffsetY": -2.105,
+      "backRoll": -0.813,
+      "backGain": [
+        0.995451807975769,
+        0.9950218796730042,
+        0.993610143661499
+      ],
+      "seamError": {
+        "default": 0.2849,
+        "shared": 0.084,
+        "fitted": 0.0631
+      }
+    },
+    "D8.jpg": {
+      "fisheyeFov": 201.959,
+      "frontOffsetX": 2.031,
+      "frontOffsetY": -0.445,
+      "backOffsetX": 4.884,
+      "backOffsetY": -4.845,
+      "backRoll": -0.873,
+      "backGain": [
+        0.9949119091033936,
+        0.9959700703620911,
+        0.9773874878883362
+      ],
+      "seamError": {
+        "default": 0.3781,
+        "shared": 0.1569,
+        "fitted": 0.1193
+      }
+    },
+    "D9.jpg": {
+      "fisheyeFov": 202.124,
+      "frontOffsetX": 0.981,
+      "frontOffsetY": 1.108,
+      "backOffsetX": 3.83,
+      "backOffsetY": -3.266,
+      "backRoll": -0.81,
+      "backGain": [
+        0.9903916716575623,
+        0.9897501468658447,
+        0.9859123826026917
+      ],
+      "seamError": {
+        "default": 0.2157,
+        "shared": 0.0738,
+        "fitted": 0.0535
+      }
+    },
+    "E1.jpg": {
+      "fisheyeFov": 201.914,
+      "frontOffsetX": 0.561,
+      "frontOffsetY": 4.711,
+      "backOffsetX": 2.961,
+      "backOffsetY": 1.293,
+      "backRoll": -0.774,
+      "backGain": [
+        1.005000114440918,
+        1.0095669031143188,
+        0.9958048462867737
+      ],
+      "seamError": {
+        "default": 0.2287,
+        "shared": 0.1102,
+        "fitted": 0.0924
+      }
+    },
+    "E2.jpg": {
+      "fisheyeFov": 201.768,
+      "frontOffsetX": 4.349,
+      "frontOffsetY": -1.116,
+      "backOffsetX": 7.32,
+      "backOffsetY": -5.033,
+      "backRoll": -0.749,
+      "backGain": [
+        1.0056623220443726,
+        1.0038021802902222,
+        1.0030710697174072
+      ],
+      "seamError": {
+        "default": 0.2475,
+        "shared": 0.1132,
+        "fitted": 0.0887
+      }
+    },
+    "E3 LIGHTING.jpg": {
+      "fisheyeFov": 201.396,
+      "frontOffsetX": 0.49,
+      "frontOffsetY": 2.874,
+      "backOffsetX": 3.865,
+      "backOffsetY": -1.307,
+      "backRoll": -0.785,
+      "backGain": [
+        0.9883118867874146,
+        0.9949150681495667,
+        1.0238685607910156
+      ],
+      "seamError": {
+        "default": 0.2793,
+        "shared": 0.0708,
+        "fitted": 0.0667
+      }
+    },
+    "E3.jpg": {
+      "fisheyeFov": 202.258,
+      "frontOffsetX": 1.521,
+      "frontOffsetY": -1.344,
+      "backOffsetX": 3.914,
+      "backOffsetY": -5.285,
+      "backRoll": -0.786,
+      "backGain": [
+        1.007818341255188,
+        1.0319406986236572,
+        1.032090425491333
+      ],
+      "seamError": {
+        "default": 0.2169,
+        "shared": 0.0728,
+        "fitted": 0.0529
+      }
+    },
+    "E4.jpg": {
+      "fisheyeFov": 201.567,
+      "frontOffsetX": 0.057,
+      "frontOffsetY": 2.925,
+      "backOffsetX": 4.13,
+      "backOffsetY": -1.149,
+      "backRoll": -0.785,
+      "backGain": [
+        0.9973108172416687,
+        0.9990816712379456,
+        1.008854866027832
+      ],
+      "seamError": {
+        "default": 0.0723,
+        "shared": 0.0252,
+        "fitted": 0.0252
+      }
+    },
+    "E5 LIGHTING.jpg": {
+      "fisheyeFov": 201.519,
+      "frontOffsetX": 2.42,
+      "frontOffsetY": -3.126,
+      "backOffsetX": 5.652,
+      "backOffsetY": -7.389,
+      "backRoll": -0.829,
+      "backGain": [
+        0.9962587952613831,
+        0.9979332089424133,
+        1.0026051998138428
+      ],
+      "seamError": {
+        "default": 0.2004,
+        "shared": 0.1099,
+        "fitted": 0.075
+      }
+    },
+    "E5.jpg": {
+      "fisheyeFov": 201.788,
+      "frontOffsetX": 0.092,
+      "frontOffsetY": 1.389,
+      "backOffsetX": 2.912,
+      "backOffsetY": -2.439,
+      "backRoll": -0.776,
+      "backGain": [
+        0.9924812316894531,
+        0.9914529919624329,
+        0.9900000095367432
+      ],
+      "seamError": {
+        "default": 0.1955,
+        "shared": 0.0889,
+        "fitted": 0.0799
+      }
+    },
+    "E6 LIGHTING.jpg": {
+      "fisheyeFov": 201.493,
+      "frontOffsetX": 1.245,
+      "frontOffsetY": -4.576,
+      "backOffsetX": 5.641,
+      "backOffsetY": -8.197,
+      "backRoll": -0.765,
+      "backGain": [
+        0.9919701814651489,
+        0.9981662034988403,
+        0.9933678507804871
+      ],
+      "seamError": {
+        "default": 0.2639,
+        "shared": 0.1083,
+        "fitted": 0.0811
+      }
+    },
+    "E6.jpg": {
+      "fisheyeFov": 201.372,
+      "frontOffsetX": -2.781,
+      "frontOffsetY": -4.109,
+      "backOffsetX": 1.165,
+      "backOffsetY": -7.824,
+      "backRoll": -0.743,
+      "backGain": [
+        0.9981974363327026,
+        1.0173625946044922,
+        1.0190476179122925
+      ],
+      "seamError": {
+        "default": 0.444,
+        "shared": 0.2066,
+        "fitted": 0.145
+      }
+    },
+    "F1.jpg": {
+      "fisheyeFov": 201.411,
+      "frontOffsetX": 7.698,
+      "frontOffsetY": -0.991,
+      "backOffsetX": 2.909,
+      "backOffsetY": -3.9,
+      "backRoll": -0.666,
+      "backGain": [
+        0.984235405921936,
+        0.982978105545044,
+        0.9755474925041199
+      ],
+      "seamError": {
+        "default": 0.1536,
+        "shared": 0.1615,
+        "fitted": 0.0843
+      }
+    },
+    "F2.jpg": {
+      "fisheyeFov": 201.219,
+      "frontOffsetX": 0.781,
+      "frontOffsetY": 3.195,
+      "backOffsetX": 4.513,
+      "backOffsetY": -1.461,
+      "backRoll": -0.784,
+      "backGain": [
+        1.0168886184692383,
+        1.0043830871582031,
+        0.9911229014396667
+      ],
+      "seamError": {
+        "default": 0.0889,
+        "shared": 0.0457,
+        "fitted": 0.0395
+      }
+    },
+    "G1.jpg": {
+      "fisheyeFov": 201.84,
+      "frontOffsetX": 1.477,
+      "frontOffsetY": 1.517,
+      "backOffsetX": 4.643,
+      "backOffsetY": -2.631,
+      "backRoll": -0.783,
+      "backGain": [
+        1.003831386566162,
+        1.0253534317016602,
+        1.0326486825942993
+      ],
+      "seamError": {
+        "default": 0.0974,
+        "shared": 0.0335,
+        "fitted": 0.0291
+      }
+    },
+    "G2.jpg": {
+      "fisheyeFov": 201.897,
+      "frontOffsetX": 1.833,
+      "frontOffsetY": 2.59,
+      "backOffsetX": 5.528,
+      "backOffsetY": -1.65,
+      "backRoll": -0.837,
+      "backGain": [
+        0.9646788835525513,
+        0.9759678840637207,
+        0.9716160297393799
+      ],
+      "seamError": {
+        "default": 0.2028,
+        "shared": 0.0561,
+        "fitted": 0.0421
+      }
+    },
+    "G3.jpg": {
+      "fisheyeFov": 201.655,
+      "frontOffsetX": 0.218,
+      "frontOffsetY": 3.114,
+      "backOffsetX": 4.08,
+      "backOffsetY": -1.333,
+      "backRoll": -0.812,
+      "backGain": [
+        0.9973286390304565,
+        1.001638650894165,
+        1.0
+      ],
+      "seamError": {
+        "default": 0.097,
+        "shared": 0.0522,
+        "fitted": 0.0518
+      }
+    },
+    "G4.jpg": {
+      "fisheyeFov": 201.241,
+      "frontOffsetX": -1.879,
+      "frontOffsetY": 0.951,
+      "backOffsetX": 4.391,
+      "backOffsetY": -1.512,
+      "backRoll": -0.841,
+      "backGain": [
+        0.9911762475967407,
+        1.0035860538482666,
+        0.9930555820465088
+      ],
+      "seamError": {
+        "default": 0.1678,
+        "shared": 0.073,
+        "fitted": 0.0555
+      }
+    },
+    "G5.jpg": {
+      "fisheyeFov": 201.075,
+      "frontOffsetX": 0.366,
+      "frontOffsetY": 2.95,
+      "backOffsetX": 4.594,
+      "backOffsetY": -1.247,
+      "backRoll": -0.818,
+      "backGain": [
+        0.9873267412185669,
+        0.9912940263748169,
+        0.985376238822937
+      ],
+      "seamError": {
+        "default": 0.18,
+        "shared": 0.0977,
+        "fitted": 0.0752
+      }
+    },
+    "H1.jpg": {
+      "fisheyeFov": 202.015,
+      "frontOffsetX": -0.674,
+      "frontOffsetY": 2.835,
+      "backOffsetX": 4.719,
+      "backOffsetY": -1.541,
+      "backRoll": -0.869,
+      "backGain": [
+        1.0391747951507568,
+        1.109299659729004,
+        1.116002082824707
+      ],
+      "seamError": {
+        "default": 0.1793,
+        "shared": 0.0999,
+        "fitted": 0.0943
+      }
+    },
+    "H2.jpg": {
+      "fisheyeFov": 201.455,
+      "frontOffsetX": 0.047,
+      "frontOffsetY": 3.537,
+      "backOffsetX": 3.834,
+      "backOffsetY": -0.773,
+      "backRoll": -0.816,
+      "backGain": [
+        1.0009353160858154,
+        0.9832491278648376,
+        0.9836885929107666
+      ],
+      "seamError": {
+        "default": 0.3313,
+        "shared": 0.2461,
+        "fitted": 0.2426
+      }
+    },
+    "H3.jpg": {
+      "fisheyeFov": 201.549,
+      "frontOffsetX": 0.051,
+      "frontOffsetY": 2.93,
+      "backOffsetX": 4.114,
+      "backOffsetY": -1.134,
+      "backRoll": -0.785,
+      "backGain": [
+        1.0615671873092651,
+        1.129863977432251,
+        1.231172800064087
+      ],
+      "seamError": {
+        "default": 0.1586,
+        "shared": 0.0658,
+        "fitted": 0.0654
+      }
+    },
+    "H4 SITTUNG.jpg": {
+      "fisheyeFov": 203.052,
+      "frontOffsetX": 1.601,
+      "frontOffsetY": -3.395,
+      "backOffsetX": 5.915,
+      "backOffsetY": -5.489,
+      "backRoll": -0.426,
+      "backGain": [
+        1.1181029081344604,
+        1.0574160814285278,
+        0.9797603487968445
+      ],
+      "seamError": {
+        "default": 0.208,
+        "shared": 0.1344,
+        "fitted": 0.1116
+      }
+    },
+    "H4.jpg": {
+      "fisheyeFov": 202.391,
+      "frontOffsetX": 0.147,
+      "frontOffsetY": -0.503,
+      "backOffsetX": 5.703,
+      "backOffsetY": -2.118,
+      "backRoll": -0.621,
+      "backGain": [
+        1.0102362632751465,
+        1.070205807685852,
+        1.1210517883300781
+      ],
+      "seamError": {
+        "default": 0.1203,
+        "shared": 0.0869,
+        "fitted": 0.0712
+      }
+    },
+    "H5.jpg": {
+      "fisheyeFov": 202.835,
+      "frontOffsetX": 1.767,
+      "frontOffsetY": 0.681,
+      "backOffsetX": 4.002,
+      "backOffsetY": -1.65,
+      "backRoll": -0.416,
+      "backGain": [
+        1.1224433183670044,
+        1.1855309009552002,
+        1.339447259902954
+      ],
+      "seamError": {
+        "default": 0.2497,
+        "shared": 0.2132,
+        "fitted": 0.1171
+      }
+    },
+    "H6.jpg": {
+      "fisheyeFov": 204.647,
+      "frontOffsetX": -1.26,
+      "frontOffsetY": -6.223,
+      "backOffsetX": 4.497,
+      "backOffsetY": -0.04,
+      "backRoll": -0.243,
+      "backGain": [
+        1.201537847518921,
+        1.2555644512176514,
+        1.5133920907974243
+      ],
+      "seamError": {
+        "default": 0.1152,
+        "shared": 0.099,
+        "fitted": 0.0456
+      }
+    },
+    "H7.jpg": {
+      "fisheyeFov": 201.603,
+      "frontOffsetX": 1.653,
+      "frontOffsetY": -0.729,
+      "backOffsetX": 4.165,
+      "backOffsetY": -5.703,
+      "backRoll": -0.786,
+      "backGain": [
+        1.0005353689193726,
+        1.0117276906967163,
+        1.0194566249847412
+      ],
+      "seamError": {
+        "default": 0.1802,
+        "shared": 0.107,
+        "fitted": 0.0749
+      }
+    },
+    "I1.jpg": {
+      "fisheyeFov": 201.963,
+      "frontOffsetX": 1.544,
+      "frontOffsetY": 3.137,
+      "backOffsetX": 2.546,
+      "backOffsetY": -1.208,
+      "backRoll": -0.797,
+      "backGain": [
+        0.9976313710212708,
+        1.0,
+        0.9888032674789429
+      ],
+      "seamError": {
+        "default": 0.3049,
+        "shared": 0.115,
+        "fitted": 0.0869
+      }
+    },
+    "I10.jpg": {
+      "fisheyeFov": 202.236,
+      "frontOffsetX": 1.666,
+      "frontOffsetY": -1.539,
+      "backOffsetX": 2.716,
+      "backOffsetY": -5.517,
+      "backRoll": -0.8,
+      "backGain": [
+        0.9989756345748901,
+        1.0020607709884644,
+        0.9980001449584961
+      ],
+      "seamError": {
+        "default": 0.1231,
+        "shared": 0.0314,
+        "fitted": 0.0246
+      }
+    },
+    "I2.jpg": {
+      "fisheyeFov": 201.891,
+      "frontOffsetX": -1.841,
+      "frontOffsetY": -3.85,
+      "backOffsetX": 1.046,
+      "backOffsetY": -8.329,
+      "backRoll": -0.819,
+      "backGain": [
+        1.000091314315796,
+        1.003370761871338,
+        1.0054692029953003
+      ],
+      "seamError": {
+        "default": 0.2111,
+        "shared": 0.1022,
+        "fitted": 0.0797
+      }
+    },
+    "I3.jpg": {
+      "fisheyeFov": 201.698,
+      "frontOffsetX": -1.547,
+      "frontOffsetY": 2.646,
+      "backOffsetX": 2.107,
+      "backOffsetY": -1.378,
+      "backRoll": -0.82,
+      "backGain": [
+        0.9841045141220093,
+        0.9751640558242798,
+        0.9612598419189453
+      ],
+      "seamError": {
+        "default": 0.1517,
+        "shared": 0.0819,
+        "fitted": 0.0737
+      }
+    },
+    "I4.jpg": {
+      "fisheyeFov": 201.314,
+      "frontOffsetX": 0.187,
+      "frontOffsetY": 3.183,
+      "backOffsetX": 4.528,
+      "backOffsetY": -1.535,
+      "backRoll": -0.748,
+      "backGain": [
+        0.9629663825035095,
+        0.9795688986778259,
+        0.9597922563552856
+      ],
+      "seamError": {
+        "default": 0.2133,
+        "shared": 0.0895,
+        "fitted": 0.0794
+      }
+    },
+    "I5.jpg": {
+      "fisheyeFov": 202.624,
+      "frontOffsetX": 4.431,
+      "frontOffsetY": -2.445,
+      "backOffsetX": 6.746,
+      "backOffsetY": -5.322,
+      "backRoll": -0.696,
+      "backGain": [
+        0.9791730046272278,
+        0.9729642271995544,
+        0.9457018971443176
+      ],
+      "seamError": {
+        "default": 0.1251,
+        "shared": 0.0642,
+        "fitted": 0.0532
+      }
+    },
+    "I6.jpg": {
+      "fisheyeFov": 202.142,
+      "frontOffsetX": 1.321,
+      "frontOffsetY": 0.899,
+      "backOffsetX": 4.602,
+      "backOffsetY": -2.563,
+      "backRoll": -0.847,
+      "backGain": [
+        0.9809398651123047,
+        0.9816574454307556,
+        0.9683037996292114
+      ],
+      "seamError": {
+        "default": 0.1513,
+        "shared": 0.0773,
+        "fitted": 0.067
+      }
+    },
+    "I7.jpg": {
+      "fisheyeFov": 201.699,
+      "frontOffsetX": 1.214,
+      "frontOffsetY": 1.973,
+      "backOffsetX": 4.18,
+      "backOffsetY": -2.651,
+      "backRoll": -0.889,
+      "backGain": [
+        0.990889310836792,
+        0.9998553395271301,
+        0.9965421557426453
+      ],
+      "seamError": {
+        "default": 0.4856,
+        "shared": 0.1418,
+        "fitted": 0.1271
+      }
+    },
+    "I8.jpg": {
+      "fisheyeFov": 201.442,
+      "frontOffsetX": 0.879,
+      "frontOffsetY": 2.741,
+      "backOffsetX": 3.291,
+      "backOffsetY": -1.665,
+      "backRoll": -0.809,
+      "backGain": [
+        0.9889592528343201,
+        0.9960184097290039,
+        0.9944878220558167
+      ],
+      "seamError": {
+        "default": 0.2929,
+        "shared": 0.0855,
+        "fitted": 0.0722
+      }
+    },
+    "I9.jpg": {
+      "fisheyeFov": 201.619,
+      "frontOffsetX": 0.052,
+      "frontOffsetY": 2.925,
+      "backOffsetX": 4.112,
+      "backOffsetY": -1.152,
+      "backRoll": -0.786,
+      "backGain": [
+        0.9920005202293396,
+        0.9966835379600525,
+        1.0050756931304932
+      ],
+      "seamError": {
+        "default": 0.1281,
+        "shared": 0.0397,
+        "fitted": 0.0397
+      }
+    },
+    "J1.jpg": {
+      "fisheyeFov": 201.804,
+      "frontOffsetX": 0.499,
+      "frontOffsetY": 1.94,
+      "backOffsetX": 3.094,
+      "backOffsetY": -1.95,
+      "backRoll": -0.829,
+      "backGain": [
+        1.013150930404663,
+        1.0485538244247437,
+        0.9990748167037964
+      ],
+      "seamError": {
+        "default": 0.2731,
+        "shared": 0.146,
+        "fitted": 0.1378
+      }
+    },
+    "J10.jpg": {
+      "fisheyeFov": 201.702,
+      "frontOffsetX": 0.664,
+      "frontOffsetY": 3.021,
+      "backOffsetX": 3.634,
+      "backOffsetY": -1.257,
+      "backRoll": -0.805,
+      "backGain": [
+        0.9299930930137634,
+        0.9173942804336548,
+        0.8930557370185852
+      ],
+      "seamError": {
+        "default": 0.2263,
+        "shared": 0.1556,
+        "fitted": 0.1539
+      }
+    },
+    "J11.jpg": {
+      "fisheyeFov": 201.741,
+      "frontOffsetX": 0.506,
+      "frontOffsetY": 2.714,
+      "backOffsetX": 4.166,
+      "backOffsetY": -1.73,
+      "backRoll": -0.814,
+      "backGain": [
+        1.0694690942764282,
+        1.0859700441360474,
+        1.1204700469970703
+      ],
+      "seamError": {
+        "default": 0.3318,
+        "shared": 0.15,
+        "fitted": 0.1474
+      }
+    },
+    "J12.jpg": {
+      "fisheyeFov": 201.645,
+      "frontOffsetX": 0.063,
+      "frontOffsetY": 2.931,
+      "backOffsetX": 4.124,
+      "backOffsetY": -1.155,
+      "backRoll": -0.785,
+      "backGain": [
+        1.1062180995941162,
+        1.2084647417068481,
+        1.3633759021759033
+      ],
+      "seamError": {
+        "default": 0.1795,
+        "shared": 0.0918,
+        "fitted": 0.0918
+      }
+    },
+    "J2.jpg": {
+      "fisheyeFov": 201.619,
+      "frontOffsetX": 0.052,
+      "frontOffsetY": 2.925,
+      "backOffsetX": 4.112,
+      "backOffsetY": -1.152,
+      "backRoll": -0.786,
+      "backGain": [
+        0.8285278081893921,
+        0.8712851405143738,
+        0.9759432077407837
+      ],
+      "seamError": {
+        "default": 0.4065,
+        "shared": 0.2485,
+        "fitted": 0.2485
+      }
+    },
+    "J3.jpg": {
+      "fisheyeFov": 201.518,
+      "frontOffsetX": 0.134,
+      "frontOffsetY": 2.997,
+      "backOffsetX": 4.086,
+      "backOffsetY": -0.615,
+      "backRoll": -0.829,
+      "backGain": [
+        0.990374743938446,
+        1.0110077857971191,
+        1.0297566652297974
+      ],
+      "seamError": {
+        "default": 0.2157,
+        "shared": 0.1482,
+        "fitted": 0.1469
+      }
+    },
+    "J4 SITTING.jpg": {
+      "fisheyeFov": 202.459,
+      "frontOffsetX": 1.387,
+      "frontOffsetY": -8.782,
+      "backOffsetX": 8.162,
+      "backOffsetY": -6.003,
+      "backRoll": -0.042,
+      "backGain": [
+        0.9124470353126526,
+        0.8779357671737671,
+        0.8452619910240173
+      ],
+      "seamError": {
+        "default": 0.3184,
+        "shared": 0.2962,
+        "fitted": 0.2044
+      }
+    },
+    "J5.jpg": {
+      "fisheyeFov": 201.543,
+      "frontOffsetX": 0.031,
+      "frontOffsetY": 4.313,
+      "backOffsetX": 3.534,
+      "backOffsetY": -1.007,
+      "backRoll": -0.878,
+      "backGain": [
+        0.9935616254806519,
+        1.0302073955535889,
+        1.0588033199310303
+      ],
+      "seamError": {
+        "default": 0.0627,
+        "shared": 0.0504,
+        "fitted": 0.0482
+      }
+    },
+    "J6.jpg": {
+      "fisheyeFov": 201.711,
+      "frontOffsetX": 0.355,
+      "frontOffsetY": 1.209,
+      "backOffsetX": 5.403,
+      "backOffsetY": -2.56,
+      "backRoll": -0.721,
+      "backGain": [
+        1.0283194780349731,
+        1.1169449090957642,
+        1.120496153831482
+      ],
+      "seamError": {
+        "default": 0.07,
+        "shared": 0.0497,
+        "fitted": 0.0483
+      }
+    },
+    "J7.jpg": {
+      "fisheyeFov": 201.307,
+      "frontOffsetX": 1.184,
+      "frontOffsetY": 2.952,
+      "backOffsetX": 3.037,
+      "backOffsetY": -0.779,
+      "backRoll": -0.842,
+      "backGain": [
+        0.997458279132843,
+        1.0030604600906372,
+        1.006335973739624
+      ],
+      "seamError": {
+        "default": 0.3536,
+        "shared": 0.2863,
+        "fitted": 0.2679
+      }
+    },
+    "J8.jpg": {
+      "fisheyeFov": 201.531,
+      "frontOffsetX": 0.068,
+      "frontOffsetY": 2.931,
+      "backOffsetX": 4.114,
+      "backOffsetY": -1.146,
+      "backRoll": -0.786,
+      "backGain": [
+        1.006542444229126,
+        1.0009385347366333,
+        0.9440227746963501
+      ],
+      "seamError": {
+        "default": 0.1673,
+        "shared": 0.078,
+        "fitted": 0.0778
+      }
+    },
+    "J9.jpg": {
+      "fisheyeFov": 201.767,
+      "frontOffsetX": 0.435,
+      "frontOffsetY": 2.628,
+      "backOffsetX": 4.33,
+      "backOffsetY": -1.77,
+      "backRoll": -0.78,
+      "backGain": [
+        0.9471327662467957,
+        0.8600647449493408,
+        0.8284566402435303
+      ],
+      "seamError": {
+        "default": 0.2103,
+        "shared": 0.097,
+        "fitted": 0.0952
+      }
+    },
+    "K1.jpg": {
+      "fisheyeFov": 199.797,
+      "frontOffsetX": 0.107,
+      "frontOffsetY": 2.877,
+      "backOffsetX": 4.583,
+      "backOffsetY": -1.175,
+      "backRoll": -0.836,
+      "backGain": [
+        0.9963608980178833,
+        0.9884952902793884,
+        0.9996784329414368
+      ],
+      "seamError": {
+        "default": 0.1445,
+        "shared": 0.079,
+        "fitted": 0.052
+      }
+    },
+    "K2.jpg": {
+      "fisheyeFov": 206.36,
+      "frontOffsetX": 0.822,
+      "frontOffsetY": -2.007,
+      "backOffsetX": -2.972,
+      "backOffsetY": 10.805,
+      "backRoll": -1.283,
+      "backGain": [
+        1.0135135650634766,
+        1.0065733194351196,
+        1.0
+      ],
+      "seamError": {
+        "default": 0.1138,
+        "shared": 0.1076,
+        "fitted": 0.0653
+      }
+    },
+    "K3.jpg": {
+      "fisheyeFov": 201.78,
+      "frontOffsetX": 0.06,
+      "frontOffsetY": 2.93,
+      "backOffsetX": 4.118,
+      "backOffsetY": -1.134,
+      "backRoll": -0.785,
+      "backGain": [
+        0.9620782732963562,
+        0.9815745949745178,
+        0.9968369007110596
+      ],
+      "seamError": {
+        "default": 0.0484,
+        "shared": 0.0302,
+        "fitted": 0.0298
+      }
+    },
+    "K4.jpg": {
+      "fisheyeFov": 201.1,
+      "frontOffsetX": -0.79,
+      "frontOffsetY": 2.208,
+      "backOffsetX": 5.112,
+      "backOffsetY": -0.79,
+      "backRoll": -0.764,
+      "backGain": [
+        0.9970735907554626,
+        1.0089826583862305,
+        1.0069729089736938
+      ],
+      "seamError": {
+        "default": 0.0533,
+        "shared": 0.0543,
+        "fitted": 0.024
+      }
+    },
+    "K5.jpg": {
+      "fisheyeFov": 201.611,
+      "frontOffsetX": 0.055,
+      "frontOffsetY": 2.927,
+      "backOffsetX": 4.129,
+      "backOffsetY": -1.151,
+      "backRoll": -0.785,
+      "backGain": [
+        0.9942528009414673,
+        0.9973646402359009,
+        1.0127530097961426
+      ],
+      "seamError": {
+        "default": 0.103,
+        "shared": 0.0486,
+        "fitted": 0.0485
+      }
+    },
+    "L1.jpg": {
+      "fisheyeFov": 201.924,
+      "frontOffsetX": 1.315,
+      "frontOffsetY": 1.195,
+      "backOffsetX": 4.684,
+      "backOffsetY": -3.57,
+      "backRoll": -0.728,
+      "backGain": [
+        0.9963160157203674,
+        1.0054113864898682,
+        1.0092036724090576
+      ],
+      "seamError": {
+        "default": 0.3144,
+        "shared": 0.0921,
+        "fitted": 0.0677
+      }
+    },
+    "L10.jpg": {
+      "fisheyeFov": 201.856,
+      "frontOffsetX": -0.431,
+      "frontOffsetY": 2.349,
+      "backOffsetX": 3.979,
+      "backOffsetY": -1.466,
+      "backRoll": -0.768,
+      "backGain": [
+        0.9940148591995239,
+        1.005813717842102,
+        1.0257585048675537
+      ],
+      "seamError": {
+        "default": 0.2414,
+        "shared": 0.0703,
+        "fitted": 0.0649
+      }
+    },
+    "L11.jpg": {
+      "fisheyeFov": 202.16,
+      "frontOffsetX": 1.849,
+      "frontOffsetY": 1.042,
+      "backOffsetX": 4.726,
+      "backOffsetY": -3.217,
+      "backRoll": -0.769,
+      "backGain": [
+        0.9991198778152466,
+        1.0008368492126465,
+        0.9918797612190247
+      ],
+      "seamError": {
+        "default": 0.3339,
+        "shared": 0.1155,
+        "fitted": 0.0734
+      }
+    },
+    "L2.jpg": {
+      "fisheyeFov": 201.723,
+      "frontOffsetX": 0.187,
+      "frontOffsetY": 2.927,
+      "backOffsetX": 3.176,
+      "backOffsetY": -1.318,
+      "backRoll": -0.853,
+      "backGain": [
+        0.9941792488098145,
+        0.9974625706672668,
+        1.0091469287872314
+      ],
+      "seamError": {
+        "default": 0.1867,
+        "shared": 0.0453,
+        "fitted": 0.0389
+      }
+    },
+    "L3.jpg": {
+      "fisheyeFov": 201.562,
+      "frontOffsetX": 0.052,
+      "frontOffsetY": 2.931,
+      "backOffsetX": 4.114,
+      "backOffsetY": -1.134,
+      "backRoll": -0.785,
+      "backGain": [
+        0.9939025640487671,
+        0.9913708567619324,
+        0.9816054701805115
+      ],
+      "seamError": {
+        "default": 0.1064,
+        "shared": 0.027,
+        "fitted": 0.0268
+      }
+    },
+    "L4.jpg": {
+      "fisheyeFov": 201.506,
+      "frontOffsetX": 0.574,
+      "frontOffsetY": 2.441,
+      "backOffsetX": 3.786,
+      "backOffsetY": -1.397,
+      "backRoll": -0.751,
+      "backGain": [
+        0.9930102229118347,
+        0.9764888286590576,
+        0.9525786638259888
+      ],
+      "seamError": {
+        "default": 0.2912,
+        "shared": 0.0474,
+        "fitted": 0.0438
+      }
+    },
+    "L5.jpg": {
+      "fisheyeFov": 201.987,
+      "frontOffsetX": 1.118,
+      "frontOffsetY": 1.922,
+      "backOffsetX": 4.485,
+      "backOffsetY": -2.437,
+      "backRoll": -0.821,
+      "backGain": [
+        0.9847292900085449,
+        0.9985155463218689,
+        1.019203782081604
+      ],
+      "seamError": {
+        "default": 0.1688,
+        "shared": 0.0514,
+        "fitted": 0.0453
+      }
+    },
+    "L6.jpg": {
+      "fisheyeFov": 201.471,
+      "frontOffsetX": 0.253,
+      "frontOffsetY": 2.775,
+      "backOffsetX": 2.634,
+      "backOffsetY": -1.543,
+      "backRoll": -0.841,
+      "backGain": [
+        0.9873648285865784,
+        0.9808525443077087,
+        0.964311420917511
+      ],
+      "seamError": {
+        "default": 0.3493,
+        "shared": 0.0954,
+        "fitted": 0.0553
+      }
+    },
+    "L7.jpg": {
+      "fisheyeFov": 202.114,
+      "frontOffsetX": 0.883,
+      "frontOffsetY": 0.958,
+      "backOffsetX": 4.157,
+      "backOffsetY": -3.144,
+      "backRoll": -0.835,
+      "backGain": [
+        0.9931556582450867,
+        1.0030479431152344,
+        1.0098708868026733
+      ],
+      "seamError": {
+        "default": 0.1206,
+        "shared": 0.0436,
+        "fitted": 0.0316
+      }
+    },
+    "L8.jpg": {
+      "fisheyeFov": 201.833,
+      "frontOffsetX": 0.988,
+      "frontOffsetY": 1.625,
+      "backOffsetX": 4.21,
+      "backOffsetY": -2.817,
+      "backRoll": -0.847,
+      "backGain": [
+        0.9950061440467834,
+        1.0008563995361328,
+        1.0069972276687622
+      ],
+      "seamError": {
+        "default": 0.2686,
+        "shared": 0.0827,
+        "fitted": 0.0717
+      }
+    },
+    "L9.jpg": {
+      "fisheyeFov": 201.527,
+      "frontOffsetX": 0.464,
+      "frontOffsetY": 2.602,
+      "backOffsetX": 3.139,
+      "backOffsetY": -1.739,
+      "backRoll": -0.794,
+      "backGain": [
+        1.0072391033172607,
+        1.0,
+        0.9766240119934082
+      ],
+      "seamError": {
+        "default": 0.2654,
+        "shared": 0.0843,
+        "fitted": 0.074
+      }
+    },
+    "M1.jpg": {
+      "fisheyeFov": 201.16,
+      "frontOffsetX": 0.89,
+      "frontOffsetY": 2.937,
+      "backOffsetX": 3.517,
+      "backOffsetY": -1.102,
+      "backRoll": -0.874,
+      "backGain": [
+        0.9867762327194214,
+        0.9792894124984741,
+        0.9631333947181702
+      ],
+      "seamError": {
+        "default": 0.1275,
+        "shared": 0.0438,
+        "fitted": 0.0329
+      }
+    },
+    "M2.jpg": {
+      "fisheyeFov": 201.706,
+      "frontOffsetX": 0.056,
+      "frontOffsetY": 2.925,
+      "backOffsetX": 4.117,
+      "backOffsetY": -1.134,
+      "backRoll": -0.785,
+      "backGain": [
+        0.9874670505523682,
+        1.0,
+        1.0024065971374512
+      ],
+      "seamError": {
+        "default": 0.0874,
+        "shared": 0.0287,
+        "fitted": 0.0286
+      }
+    },
+    "M3.jpg": {
+      "fisheyeFov": 200.661,
+      "frontOffsetX": 3.5,
+      "frontOffsetY": 0.511,
+      "backOffsetX": 5.247,
+      "backOffsetY": 0.51,
+      "backRoll": -1.188,
+      "backGain": [
+        0.9822961091995239,
+        0.9926470518112183,
+        0.9830432534217834
+      ],
+      "seamError": {
+        "default": 0.0499,
+        "shared": 0.0544,
+        "fitted": 0.0221
+      }
+    },
+    "N1.jpg": {
+      "fisheyeFov": 201.327,
+      "frontOffsetX": -0.456,
+      "frontOffsetY": 3.518,
+      "backOffsetX": 4.0,
+      "backOffsetY": -0.435,
+      "backRoll": -0.863,
+      "backGain": [
+        0.9680796265602112,
+        0.9552438855171204,
+        0.9464617967605591
+      ],
+      "seamError": {
+        "default": 0.078,
+        "shared": 0.0292,
+        "fitted": 0.0254
+      }
+    },
+    "N2.jpg": {
+      "fisheyeFov": 201.905,
+      "frontOffsetX": -1.181,
+      "frontOffsetY": 2.811,
+      "backOffsetX": 1.86,
+      "backOffsetY": -2.303,
+      "backRoll": -0.931,
+      "backGain": [
+        1.0001755952835083,
+        1.0035943984985352,
+        0.9955232739448547
+      ],
+      "seamError": {
+        "default": 0.0745,
+        "shared": 0.0292,
+        "fitted": 0.0243
+      }
+    },
+    "N3.jpg": {
+      "fisheyeFov": 201.6,
+      "frontOffsetX": 0.948,
+      "frontOffsetY": 2.522,
+      "backOffsetX": 4.525,
+      "backOffsetY": -1.828,
+      "backRoll": -0.821,
+      "backGain": [
+        1.0007050037384033,
+        0.9759436845779419,
+        0.950921893119812
+      ],
+      "seamError": {
+        "default": 0.2934,
+        "shared": 0.0864,
+        "fitted": 0.0787
+      }
+    },
+    "N4.jpg": {
+      "fisheyeFov": 200.81,
+      "frontOffsetX": -1.308,
+      "frontOffsetY": 3.034,
+      "backOffsetX": 4.855,
+      "backOffsetY": -0.046,
+      "backRoll": -0.727,
+      "backGain": [
+        0.9902302026748657,
+        0.9718018770217896,
+        0.9684065580368042
+      ],
+      "seamError": {
+        "default": 0.2182,
+        "shared": 0.12,
+        "fitted": 0.0993
+      }
+    },
+    "N5.jpg": {
+      "fisheyeFov": 201.718,
+      "frontOffsetX": 1.199,
+      "frontOffsetY": 2.76,
+      "backOffsetX": 5.468,
+      "backOffsetY": -0.719,
+      "backRoll": -0.829,
+      "backGain": [
+        0.9805194735527039,
+        0.9682687520980835,
+        0.9710993766784668
+      ],
+      "seamError": {
+        "default": 0.1348,
+        "shared": 0.0693,
+        "fitted": 0.0643
+      }
+    },
+    "O1.jpg": {
+      "fisheyeFov": 201.666,
+      "frontOffsetX": 0.577,
+      "frontOffsetY": 3.116,
+      "backOffsetX": 3.613,
+      "backOffsetY": -1.029,
+      "backRoll": -0.824,
+      "backGain": [
+        0.9900156259536743,
+        0.9999222159385681,
+        1.0433415174484253
+      ],
+      "seamError": {
+        "default": 0.1235,
+        "shared": 0.0349,
+        "fitted": 0.033
+      }
+    },
+    "O2.jpg": {
+      "fisheyeFov": 201.909,
+      "frontOffsetX": 0.387,
+      "frontOffsetY": 2.536,
+      "backOffsetX": 3.826,
+      "backOffsetY": -1.512,
+      "backRoll": -0.79,
+      "backGain": [
+        0.9918259382247925,
+        1.0024663209915161,
+        1.007930040359497
+      ],
+      "seamError": {
+        "default": 0.0795,
+        "shared": 0.034,
+        "fitted": 0.0304
+      }
+    },
+    "O3.jpg": {
+      "fisheyeFov": 201.738,
+      "frontOffsetX": -3.606,
+      "frontOffsetY": 1.485,
+      "backOffsetX": 0.919,
+      "backOffsetY": -7.658,
+      "backRoll": -1.177,
+      "backGain": [
+        0.9937569499015808,
+        1.0171399116516113,
+        1.0291037559509277
+      ],
+      "seamError": {
+        "default": 0.2728,
+        "shared": 0.2455,
+        "fitted": 0.1057
+      }
+    },
+    "O4.jpg": {
+      "fisheyeFov": 201.145,
+      "frontOffsetX": -1.729,
+      "frontOffsetY": 1.424,
+      "backOffsetX": 4.95,
+      "backOffsetY": -1.694,
+      "backRoll": -0.907,
+      "backGain": [
+        0.9915268421173096,
+        0.9999029040336609,
+        1.037009358406067
+      ],
+      "seamError": {
+        "default": 0.2699,
+        "shared": 0.119,
+        "fitted": 0.1029
+      }
+    },
+    "O5.jpg": {
+      "fisheyeFov": 201.619,
+      "frontOffsetX": 0.05,
+      "frontOffsetY": 2.925,
+      "backOffsetX": 4.112,
+      "backOffsetY": -1.152,
+      "backRoll": -0.786,
+      "backGain": [
+        0.9915454387664795,
+        1.0008500814437866,
+        1.019133448600769
+      ],
+      "seamError": {
+        "default": 0.123,
+        "shared": 0.0539,
+        "fitted": 0.0539
+      }
+    },
+    "O6.jpg": {
+      "fisheyeFov": 201.309,
+      "frontOffsetX": 0.054,
+      "frontOffsetY": 2.507,
+      "backOffsetX": 5.588,
+      "backOffsetY": -1.625,
+      "backRoll": -0.762,
+      "backGain": [
+        0.9789077043533325,
+        1.0068492889404297,
+        1.0074466466903687
+      ],
+      "seamError": {
+        "default": 0.153,
+        "shared": 0.0555,
+        "fitted": 0.0455
+      }
+    },
+    "O7.jpg": {
+      "fisheyeFov": 201.64,
+      "frontOffsetX": 0.532,
+      "frontOffsetY": 3.066,
+      "backOffsetX": 3.271,
+      "backOffsetY": -0.873,
+      "backRoll": -0.79,
+      "backGain": [
+        1.0009325742721558,
+        1.0098674297332764,
+        1.0253633260726929
+      ],
+      "seamError": {
+        "default": 0.1812,
+        "shared": 0.0686,
+        "fitted": 0.0648
+      }
+    },
+    "O8.jpg": {
+      "fisheyeFov": 201.078,
+      "frontOffsetX": 1.503,
+      "frontOffsetY": 4.119,
+      "backOffsetX": 2.008,
+      "backOffsetY": -1.307,
+      "backRoll": -0.869,
+      "backGain": [
+        1.0036201477050781,
+        1.0204277038574219,
+        1.0485745668411255
+      ],
+      "seamError": {
+        "default": 0.515,
+        "shared": 0.2415,
+        "fitted": 0.1154
+      }
+    },
+    "P1.jpg": {
+      "fisheyeFov": 200.884,
+      "frontOffsetX": 5.279,
+      "frontOffsetY": 0.358,
+      "backOffsetX": 1.004,
+      "backOffsetY": -0.326,
+      "backRoll": -0.833,
+      "backGain": [
+        0.9259890913963318,
+        0.8586341738700867,
+        0.8961536288261414
+      ],
+      "seamError": {
+        "default": 0.0886,
+        "shared": 0.0969,
+        "fitted": 0.0828
+      }
+    },
+    "א1.jpg": {
+      "fisheyeFov": 201.962,
+      "frontOffsetX": 1.081,
+      "frontOffsetY": 2.384,
+      "backOffsetX": 4.293,
+      "backOffsetY": -1.83,
+      "backRoll": -0.792,
+      "backGain": [
+        0.9953787326812744,
+        0.9878751039505005,
+        0.9848244786262512
+      ],
+      "seamError": {
+        "default": 0.1429,
+        "shared": 0.0423,
+        "fitted": 0.0386
+      }
+    },
+    "א2.jpg": {
+      "fisheyeFov": 201.848,
+      "frontOffsetX": -1.0,
+      "frontOffsetY": 3.638,
+      "backOffsetX": 2.887,
+      "backOffsetY": -0.681,
+      "backRoll": -0.754,
+      "backGain": [
+        1.0217251777648926,
+        0.9931967258453369,
+        0.9811179637908936
+      ],
+      "seamError": {
+        "default": 0.2224,
+        "shared": 0.087,
+        "fitted": 0.0747
+      }
+    },
+    "א3.jpg": {
+      "fisheyeFov": 202.359,
+      "frontOffsetX": 1.973,
+      "frontOffsetY": -0.898,
+      "backOffsetX": 5.755,
+      "backOffsetY": -4.355,
+      "backRoll": -0.725,
+      "backGain": [
+        0.9793037176132202,
+        0.9827706813812256,
+        0.9829545617103577
+      ],
+      "seamError": {
+        "default": 0.1319,
+        "shared": 0.0631,
+        "fitted": 0.0525
+      }
+    },
+    "א4.jpg": {
+      "fisheyeFov": 201.762,
+      "frontOffsetX": 0.436,
+      "frontOffsetY": 4.422,
+      "backOffsetX": 4.099,
+      "backOffsetY": 0.059,
+      "backRoll": -0.845,
+      "backGain": [
+        0.9886013269424438,
+        0.9845090508460999,
+        0.9823233485221863
+      ],
+      "seamError": {
+        "default": 0.2719,
+        "shared": 0.0844,
+        "fitted": 0.075
+      }
+    },
+    "ב1.jpg": {
+      "fisheyeFov": 201.88,
+      "frontOffsetX": 0.635,
+      "frontOffsetY": 2.554,
+      "backOffsetX": 3.619,
+      "backOffsetY": -1.72,
+      "backRoll": -0.811,
+      "backGain": [
+        1.004347562789917,
+        1.0117284059524536,
+        1.0064516067504883
+      ],
+      "seamError": {
+        "default": 0.0636,
+        "shared": 0.0189,
+        "fitted": 0.0162
+      }
+    },
+    "ב2.jpg": {
+      "fisheyeFov": 201.704,
+      "frontOffsetX": 0.864,
+      "frontOffsetY": 4.414,
+      "backOffsetX": 3.67,
+      "backOffsetY": 0.233,
+      "backRoll": -0.843,
+      "backGain": [
+        1.0467240810394287,
+        1.0129855871200562,
+        1.0031611919403076
+      ],
+      "seamError": {
+        "default": 0.1286,
+        "shared": 0.0506,
+        "fitted": 0.0417
+      }
+    },
+    "ב3.jpg": {
+      "fisheyeFov": 201.646,
+      "frontOffsetX": 0.053,
+      "frontOffsetY": 2.931,
+      "backOffsetX": 4.129,
+      "backOffsetY": -1.147,
+      "backRoll": -0.786,
+      "backGain": [
+        1.0087827444076538,
+        1.0093070268630981,
+        1.000260591506958
+      ],
+      "seamError": {
+        "default": 0.0366,
+        "shared": 0.0149,
+        "fitted": 0.0148
+      }
+    },
+    "ב4.jpg": {
+      "fisheyeFov": 202.032,
+      "frontOffsetX": 1.634,
+      "frontOffsetY": 2.065,
+      "backOffsetX": 4.004,
+      "backOffsetY": -2.15,
+      "backRoll": -0.786,
+      "backGain": [
+        1.0106003284454346,
+        0.9946078658103943,
+        0.989769697189331
+      ],
+      "seamError": {
+        "default": 0.0978,
+        "shared": 0.0421,
+        "fitted": 0.0305
+      }
+    },
+    "ב5.jpg": {
+      "fisheyeFov": 202.033,
+      "frontOffsetX": 1.561,
+      "frontOffsetY": 2.105,
+      "backOffsetX": 4.437,
+      "backOffsetY": -2.075,
+      "backRoll": -0.814,
+      "backGain": [
+        1.0224921703338623,
+        0.9896399974822998,
+        0.9851153492927551
+      ],
+      "seamError": {
+        "default": 0.181,
+        "shared": 0.0672,
+        "fitted": 0.0527
+      }
+    },
+    "ב6.jpg": {
+      "fisheyeFov": 201.598,
+      "frontOffsetX": 0.051,
+      "frontOffsetY": 2.943,
+      "backOffsetX": 4.12,
+      "backOffsetY": -1.147,
+      "backRoll": -0.785,
+      "backGain": [
+        0.9683743715286255,
+        0.9716182947158813,
+        0.9613304734230042
+      ],
+      "seamError": {
+        "default": 0.2023,
+        "shared": 0.0418,
+        "fitted": 0.0418
+      }
+    },
+    "ב7.jpg": {
+      "fisheyeFov": 201.857,
+      "frontOffsetX": 0.458,
+      "frontOffsetY": 2.764,
+      "backOffsetX": 3.541,
+      "backOffsetY": -1.663,
+      "backRoll": -0.784,
+      "backGain": [
+        0.9913510084152222,
+        0.9830713868141174,
+        0.978022575378418
+      ],
+      "seamError": {
+        "default": 0.1402,
+        "shared": 0.0447,
+        "fitted": 0.0406
+      }
+    },
+    "ב8.jpg": {
+      "fisheyeFov": 201.667,
+      "frontOffsetX": 0.059,
+      "frontOffsetY": 2.943,
+      "backOffsetX": 4.112,
+      "backOffsetY": -1.146,
+      "backRoll": -0.785,
+      "backGain": [
+        0.9877405762672424,
+        0.9889918565750122,
+        0.9747767448425293
+      ],
+      "seamError": {
+        "default": 0.1123,
+        "shared": 0.0345,
+        "fitted": 0.0344
+      }
+    },
+    "ג1.jpg": {
+      "fisheyeFov": 201.644,
+      "frontOffsetX": 0.304,
+      "frontOffsetY": 2.983,
+      "backOffsetX": 3.682,
+      "backOffsetY": -1.186,
+      "backRoll": -0.825,
+      "backGain": [
+        0.984350323677063,
+        0.9956226348876953,
+        0.9825782775878906
+      ],
+      "seamError": {
+        "default": 0.2097,
+        "shared": 0.0218,
+        "fitted": 0.0199
+      }
+    },
+    "ג10.jpg": {
+      "fisheyeFov": 201.464,
+      "frontOffsetX": 1.875,
+      "frontOffsetY": 1.846,
+      "backOffsetX": 3.093,
+      "backOffsetY": -2.688,
+      "backRoll": -0.727,
+      "backGain": [
+        0.9784945249557495,
+        0.9960551261901855,
+        0.9935259819030762
+      ],
+      "seamError": {
+        "default": 0.0756,
+        "shared": 0.0282,
+        "fitted": 0.0204
+      }
+    },
+    "ג2.jpg": {
+      "fisheyeFov": 201.84,
+      "frontOffsetX": 0.173,
+      "frontOffsetY": 3.081,
+      "backOffsetX": 4.021,
+      "backOffsetY": -1.171,
+      "backRoll": -0.824,
+      "backGain": [
+        1.0001174211502075,
+        0.9871357679367065,
+        0.9860140085220337
+      ],
+      "seamError": {
+        "default": 0.108,
+        "shared": 0.0362,
+        "fitted": 0.0336
+      }
+    },
+    "ג3.jpg": {
+      "fisheyeFov": 201.591,
+      "frontOffsetX": 0.223,
+      "frontOffsetY": 4.299,
+      "backOffsetX": 3.387,
+      "backOffsetY": 0.144,
+      "backRoll": -0.793,
+      "backGain": [
+        0.9792405366897583,
+        0.974281370639801,
+        0.9608639478683472
+      ],
+      "seamError": {
+        "default": 0.1241,
+        "shared": 0.0332,
+        "fitted": 0.0294
+      }
+    },
+    "ג4.jpg": {
+      "fisheyeFov": 201.737,
+      "frontOffsetX": 0.476,
+      "frontOffsetY": 2.79,
+      "backOffsetX": 3.872,
+      "backOffsetY": -1.477,
+      "backRoll": -0.825,
+      "backGain": [
+        0.9572461843490601,
+        0.9558217525482178,
+        0.8985952138900757
+      ],
+      "seamError": {
+        "default": 0.1159,
+        "shared": 0.0321,
+        "fitted": 0.0298
+      }
+    },
+    "ג5.jpg": {
+      "fisheyeFov": 201.706,
+      "frontOffsetX": 1.112,
+      "frontOffsetY": 2.24,
+      "backOffsetX": 4.25,
+      "backOffsetY": -1.975,
+      "backRoll": -0.755,
+      "backGain": [
+        1.009049654006958,
+        1.0069448947906494,
+        0.993150532245636
+      ],
+      "seamError": {
+        "default": 0.1237,
+        "shared": 0.0347,
+        "fitted": 0.0306
+      }
+    },
+    "ג6.jpg": {
+      "fisheyeFov": 201.544,
+      "frontOffsetX": 0.994,
+      "frontOffsetY": 1.045,
+      "backOffsetX": 3.616,
+      "backOffsetY": -2.868,
+      "backRoll": -0.789,
+      "backGain": [
+        0.9859776496887207,
+        0.9790200591087341,
+        0.9567012786865234
+      ],
+      "seamError": {
+        "default": 0.19,
+        "shared": 0.0768,
+        "fitted": 0.0584
+      }
+    },
+    "ג7.jpg": {
+      "fisheyeFov": 201.923,
+      "frontOffsetX": 0.07,
+      "frontOffsetY": 2.932,
+      "backOffsetX": 4.113,
+      "backOffsetY": -1.151,
+      "backRoll": -0.785,
+      "backGain": [
+        0.9888705015182495,
+        0.9930862784385681,
+        0.9851772785186768
+      ],
+      "seamError": {
+        "default": 0.0712,
+        "shared": 0.0168,
+        "fitted": 0.0155
+      }
+    },
+    "ג8.jpg": {
+      "fisheyeFov": 201.237,
+      "frontOffsetX": 0.546,
+      "frontOffsetY": 2.493,
+      "backOffsetX": 3.079,
+      "backOffsetY": -1.19,
+      "backRoll": -0.76,
+      "backGain": [
+        0.9699385762214661,
+        0.970891535282135,
+        0.9380404353141785
+      ],
+      "seamError": {
+        "default": 0.0928,
+        "shared": 0.0437,
+        "fitted": 0.0383
+      }
+    },
+    "ג9.jpg": {
+      "fisheyeFov": 201.84,
+      "frontOffsetX": 1.74,
+      "frontOffsetY": 0.504,
+      "backOffsetX": 5.397,
+      "backOffsetY": -4.117,
+      "backRoll": -0.674,
+      "backGain": [
+        1.0036964416503906,
+        1.012067437171936,
+        1.003981351852417
+      ],
+      "seamError": {
+        "default": 0.1551,
+        "shared": 0.0625,
+        "fitted": 0.0556
+      }
+    }
+  },
+  "calibratedWidth": 2048
+}

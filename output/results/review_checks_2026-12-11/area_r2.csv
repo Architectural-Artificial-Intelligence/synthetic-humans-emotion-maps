@@ -1,0 +1,7 @@
+format,score,r2_area_map,r2_area_model_median,r2_area_model_min,r2_area_model_max,r2_square_vs_building,r2_area_open_roofed
+panorama,PA,0.1142,0.108,0.0699,0.1491,0.0622,0.1203
+panorama,NA,0.0348,0.0445,0.0179,0.1304,0.001,0.0303
+8 views,PA,0.1032,0.1079,0.0451,0.1467,0.0619,0.111
+8 views,NA,0.0274,0.0451,0.0291,0.0675,0.0039,0.0257
+single photos,PA,0.2659,0.2794,0.1792,0.3147,0.2159,0.2869
+single photos,NA,0.1422,0.1342,0.0209,0.291,0.1344,0.1639

@@ -1,0 +1,321 @@
+outcome,score,model,term,estimate,r2
+8views,PA,GPT-5.4,intercept,0.316668,0.886705
+8views,PA,GPT-5.4,covariate,1.046284,0.886705
+8views,PA,GPT-5.4,"area: Louis hall, ground floor",1.278451,0.886705
+8views,PA,GPT-5.4,area: Second floor,1.649584,0.886705
+8views,PA,GPT-5.4,area: Louis balcony,2.709036,0.886705
+8views,PA,GPT-5.4,area: Sela hall,2.371856,0.886705
+8views,PA,GPT-5.4,heterogeneity (per SD),0.297202,0.886705
+8views,PA,GPT-5.4,openness (per SD),0.592800,0.886705
+8views,PA,GPT-5.4,"heterogeneity slope, garden (per SD)",-0.392340,0.896527
+8views,PA,GPT-5.4,"heterogeneity slope, building (per SD)",0.621279,0.896527
+8views,PA,GPT Sol,intercept,-0.995375,0.913844
+8views,PA,GPT Sol,covariate,1.060682,0.913844
+8views,PA,GPT Sol,"area: Louis hall, ground floor",1.185739,0.913844
+8views,PA,GPT Sol,area: Second floor,1.140758,0.913844
+8views,PA,GPT Sol,area: Louis balcony,2.294381,0.913844
+8views,PA,GPT Sol,area: Sela hall,1.862500,0.913844
+8views,PA,GPT Sol,heterogeneity (per SD),0.238575,0.913844
+8views,PA,GPT Sol,openness (per SD),-0.162541,0.913844
+8views,PA,GPT Sol,"heterogeneity slope, garden (per SD)",-0.304158,0.922320
+8views,PA,GPT Sol,"heterogeneity slope, building (per SD)",0.499830,0.922320
+8views,PA,Gemini 3.1,intercept,-0.633632,0.816465
+8views,PA,Gemini 3.1,covariate,1.155518,0.816465
+8views,PA,Gemini 3.1,"area: Louis hall, ground floor",1.238071,0.816465
+8views,PA,Gemini 3.1,area: Second floor,2.494180,0.816465
+8views,PA,Gemini 3.1,area: Louis balcony,3.969681,0.816465
+8views,PA,Gemini 3.1,area: Sela hall,4.544955,0.816465
+8views,PA,Gemini 3.1,heterogeneity (per SD),0.254605,0.816465
+8views,PA,Gemini 3.1,openness (per SD),0.156177,0.816465
+8views,PA,Gemini 3.1,"heterogeneity slope, garden (per SD)",-0.842169,0.833200
+8views,PA,Gemini 3.1,"heterogeneity slope, building (per SD)",0.775627,0.833200
+8views,PA,Gemini Carbon,intercept,2.941438,0.841699
+8views,PA,Gemini Carbon,covariate,0.965216,0.841699
+8views,PA,Gemini Carbon,"area: Louis hall, ground floor",2.266677,0.841699
+8views,PA,Gemini Carbon,area: Second floor,2.639157,0.841699
+8views,PA,Gemini Carbon,area: Louis balcony,3.681350,0.841699
+8views,PA,Gemini Carbon,area: Sela hall,2.604844,0.841699
+8views,PA,Gemini Carbon,heterogeneity (per SD),0.325266,0.841699
+8views,PA,Gemini Carbon,openness (per SD),0.071960,0.841699
+8views,PA,Gemini Carbon,"heterogeneity slope, garden (per SD)",-0.351477,0.859580
+8views,PA,Gemini Carbon,"heterogeneity slope, building (per SD)",0.647052,0.859580
+8views,PA,Qwen3.5,intercept,0.275056,0.803624
+8views,PA,Qwen3.5,covariate,1.054183,0.803624
+8views,PA,Qwen3.5,"area: Louis hall, ground floor",0.721871,0.803624
+8views,PA,Qwen3.5,area: Second floor,1.248500,0.803624
+8views,PA,Qwen3.5,area: Louis balcony,2.524580,0.803624
+8views,PA,Qwen3.5,area: Sela hall,1.814522,0.803624
+8views,PA,Qwen3.5,heterogeneity (per SD),0.137484,0.803624
+8views,PA,Qwen3.5,openness (per SD),-0.163239,0.803624
+8views,PA,Qwen3.5,"heterogeneity slope, garden (per SD)",-0.449602,0.812728
+8views,PA,Qwen3.5,"heterogeneity slope, building (per SD)",0.414395,0.812728
+8views,PA,Qwen3.8,intercept,1.590368,0.702059
+8views,PA,Qwen3.8,covariate,0.985462,0.702059
+8views,PA,Qwen3.8,"area: Louis hall, ground floor",0.974697,0.702059
+8views,PA,Qwen3.8,area: Second floor,1.620731,0.702059
+8views,PA,Qwen3.8,area: Louis balcony,2.105914,0.702059
+8views,PA,Qwen3.8,area: Sela hall,1.800472,0.702059
+8views,PA,Qwen3.8,heterogeneity (per SD),0.146919,0.702059
+8views,PA,Qwen3.8,openness (per SD),0.596702,0.702059
+8views,PA,Qwen3.8,"heterogeneity slope, garden (per SD)",-0.346791,0.713003
+8views,PA,Qwen3.8,"heterogeneity slope, building (per SD)",0.380550,0.713003
+8views,PA,Kimi K2.6,intercept,-1.092720,0.788230
+8views,PA,Kimi K2.6,covariate,1.134305,0.788230
+8views,PA,Kimi K2.6,"area: Louis hall, ground floor",1.318173,0.788230
+8views,PA,Kimi K2.6,area: Second floor,1.124269,0.788230
+8views,PA,Kimi K2.6,area: Louis balcony,3.116718,0.788230
+8views,PA,Kimi K2.6,area: Sela hall,2.596398,0.788230
+8views,PA,Kimi K2.6,heterogeneity (per SD),0.478495,0.788230
+8views,PA,Kimi K2.6,openness (per SD),-0.396093,0.788230
+8views,PA,Kimi K2.6,"heterogeneity slope, garden (per SD)",-0.204615,0.802524
+8views,PA,Kimi K2.6,"heterogeneity slope, building (per SD)",0.801047,0.802524
+8views,PA,Kimi K3.1,intercept,-1.722960,0.851177
+8views,PA,Kimi K3.1,covariate,1.127124,0.851177
+8views,PA,Kimi K3.1,"area: Louis hall, ground floor",1.516549,0.851177
+8views,PA,Kimi K3.1,area: Second floor,1.544589,0.851177
+8views,PA,Kimi K3.1,area: Louis balcony,2.678209,0.851177
+8views,PA,Kimi K3.1,area: Sela hall,2.433517,0.851177
+8views,PA,Kimi K3.1,heterogeneity (per SD),0.054087,0.851177
+8views,PA,Kimi K3.1,openness (per SD),-0.252315,0.851177
+8views,PA,Kimi K3.1,"heterogeneity slope, garden (per SD)",-0.762445,0.869600
+8views,PA,Kimi K3.1,"heterogeneity slope, building (per SD)",0.442933,0.869600
+8views,NA,GPT-5.4,intercept,-0.045766,0.814576
+8views,NA,GPT-5.4,covariate,1.037908,0.814576
+8views,NA,GPT-5.4,"area: Louis hall, ground floor",-0.139665,0.814576
+8views,NA,GPT-5.4,area: Second floor,-0.408171,0.814576
+8views,NA,GPT-5.4,area: Louis balcony,-0.178022,0.814576
+8views,NA,GPT-5.4,area: Sela hall,0.224331,0.814576
+8views,NA,GPT-5.4,heterogeneity (per SD),-0.012143,0.814576
+8views,NA,GPT-5.4,openness (per SD),0.055764,0.814576
+8views,NA,GPT-5.4,"heterogeneity slope, garden (per SD)",0.064949,0.817023
+8views,NA,GPT-5.4,"heterogeneity slope, building (per SD)",-0.067650,0.817023
+8views,NA,GPT Sol,intercept,1.283051,0.707787
+8views,NA,GPT Sol,covariate,0.899861,0.707787
+8views,NA,GPT Sol,"area: Louis hall, ground floor",-0.153562,0.707787
+8views,NA,GPT Sol,area: Second floor,-0.388103,0.707787
+8views,NA,GPT Sol,area: Louis balcony,-0.159939,0.707787
+8views,NA,GPT Sol,area: Sela hall,-0.301975,0.707787
+8views,NA,GPT Sol,heterogeneity (per SD),-0.046910,0.707787
+8views,NA,GPT Sol,openness (per SD),0.133918,0.707787
+8views,NA,GPT Sol,"heterogeneity slope, garden (per SD)",0.126912,0.730610
+8views,NA,GPT Sol,"heterogeneity slope, building (per SD)",-0.180091,0.730610
+8views,NA,Gemini 3.1,intercept,3.610439,0.508671
+8views,NA,Gemini 3.1,covariate,0.679804,0.508671
+8views,NA,Gemini 3.1,"area: Louis hall, ground floor",-0.390331,0.508671
+8views,NA,Gemini 3.1,area: Second floor,-0.788311,0.508671
+8views,NA,Gemini 3.1,area: Louis balcony,-0.425422,0.508671
+8views,NA,Gemini 3.1,area: Sela hall,-0.839790,0.508671
+8views,NA,Gemini 3.1,heterogeneity (per SD),-0.054735,0.508671
+8views,NA,Gemini 3.1,openness (per SD),-0.055568,0.508671
+8views,NA,Gemini 3.1,"heterogeneity slope, garden (per SD)",0.193868,0.551950
+8views,NA,Gemini 3.1,"heterogeneity slope, building (per SD)",-0.242002,0.551950
+8views,NA,Gemini Carbon,intercept,2.715289,0.644783
+8views,NA,Gemini Carbon,covariate,0.778355,0.644783
+8views,NA,Gemini Carbon,"area: Louis hall, ground floor",-0.364403,0.644783
+8views,NA,Gemini Carbon,area: Second floor,-0.689419,0.644783
+8views,NA,Gemini Carbon,area: Louis balcony,-0.527430,0.644783
+8views,NA,Gemini Carbon,area: Sela hall,-0.670676,0.644783
+8views,NA,Gemini Carbon,heterogeneity (per SD),-0.001334,0.644783
+8views,NA,Gemini Carbon,openness (per SD),0.135340,0.644783
+8views,NA,Gemini Carbon,"heterogeneity slope, garden (per SD)",0.219741,0.685196
+8views,NA,Gemini Carbon,"heterogeneity slope, building (per SD)",-0.157024,0.685196
+8views,NA,Qwen3.5,intercept,0.217242,0.558390
+8views,NA,Qwen3.5,covariate,0.980646,0.558390
+8views,NA,Qwen3.5,"area: Louis hall, ground floor",-0.562985,0.558390
+8views,NA,Qwen3.5,area: Second floor,-0.321676,0.558390
+8views,NA,Qwen3.5,area: Louis balcony,-0.656949,0.558390
+8views,NA,Qwen3.5,area: Sela hall,-1.048514,0.558390
+8views,NA,Qwen3.5,heterogeneity (per SD),0.004537,0.558390
+8views,NA,Qwen3.5,openness (per SD),0.274096,0.558390
+8views,NA,Qwen3.5,"heterogeneity slope, garden (per SD)",0.209619,0.564266
+8views,NA,Qwen3.5,"heterogeneity slope, building (per SD)",-0.112920,0.564266
+8views,NA,Qwen3.8,intercept,0.402956,0.353946
+8views,NA,Qwen3.8,covariate,0.954706,0.353946
+8views,NA,Qwen3.8,"area: Louis hall, ground floor",0.102119,0.353946
+8views,NA,Qwen3.8,area: Second floor,0.366357,0.353946
+8views,NA,Qwen3.8,area: Louis balcony,0.032444,0.353946
+8views,NA,Qwen3.8,area: Sela hall,-0.100132,0.353946
+8views,NA,Qwen3.8,heterogeneity (per SD),0.093845,0.353946
+8views,NA,Qwen3.8,openness (per SD),0.492738,0.353946
+8views,NA,Qwen3.8,"heterogeneity slope, garden (per SD)",0.129893,0.354347
+8views,NA,Qwen3.8,"heterogeneity slope, building (per SD)",0.069734,0.354347
+8views,NA,Kimi K2.6,intercept,-0.373599,0.533317
+8views,NA,Kimi K2.6,covariate,1.064079,0.533317
+8views,NA,Kimi K2.6,"area: Louis hall, ground floor",-0.248221,0.533317
+8views,NA,Kimi K2.6,area: Second floor,-0.665654,0.533317
+8views,NA,Kimi K2.6,area: Louis balcony,-0.409393,0.533317
+8views,NA,Kimi K2.6,area: Sela hall,-0.638178,0.533317
+8views,NA,Kimi K2.6,heterogeneity (per SD),0.138618,0.533317
+8views,NA,Kimi K2.6,openness (per SD),0.074577,0.533317
+8views,NA,Kimi K2.6,"heterogeneity slope, garden (per SD)",0.437789,0.567691
+8views,NA,Kimi K2.6,"heterogeneity slope, building (per SD)",-0.060050,0.567691
+8views,NA,Kimi K3.1,intercept,1.559868,0.779261
+8views,NA,Kimi K3.1,covariate,0.873300,0.779261
+8views,NA,Kimi K3.1,"area: Louis hall, ground floor",-0.002888,0.779261
+8views,NA,Kimi K3.1,area: Second floor,-0.308109,0.779261
+8views,NA,Kimi K3.1,area: Louis balcony,-0.071445,0.779261
+8views,NA,Kimi K3.1,area: Sela hall,0.013305,0.779261
+8views,NA,Kimi K3.1,heterogeneity (per SD),0.048199,0.779261
+8views,NA,Kimi K3.1,openness (per SD),0.169619,0.779261
+8views,NA,Kimi K3.1,"heterogeneity slope, garden (per SD)",0.252681,0.797951
+8views,NA,Kimi K3.1,"heterogeneity slope, building (per SD)",-0.109327,0.797951
+pano,PA,GPT-5.4,intercept,4.651582,0.904112
+pano,PA,GPT-5.4,covariate,0.867765,0.904112
+pano,PA,GPT-5.4,"area: Louis hall, ground floor",-0.540712,0.904112
+pano,PA,GPT-5.4,area: Second floor,-0.232148,0.904112
+pano,PA,GPT-5.4,area: Louis balcony,-0.631525,0.904112
+pano,PA,GPT-5.4,area: Sela hall,-1.528000,0.904112
+pano,PA,GPT-5.4,heterogeneity (per SD),-0.169533,0.904112
+pano,PA,GPT-5.4,openness (per SD),-0.182489,0.904112
+pano,PA,GPT-5.4,"heterogeneity slope, garden (per SD)",0.158644,0.906601
+pano,PA,GPT-5.4,"heterogeneity slope, building (per SD)",-0.326501,0.906601
+pano,PA,GPT Sol,intercept,4.433522,0.926938
+pano,PA,GPT Sol,covariate,0.874925,0.926938
+pano,PA,GPT Sol,"area: Louis hall, ground floor",-0.035633,0.926938
+pano,PA,GPT Sol,area: Second floor,0.035118,0.926938
+pano,PA,GPT Sol,area: Louis balcony,0.121321,0.926938
+pano,PA,GPT Sol,area: Sela hall,-0.310614,0.926938
+pano,PA,GPT Sol,heterogeneity (per SD),-0.004451,0.926938
+pano,PA,GPT Sol,openness (per SD),0.014093,0.926938
+pano,PA,GPT Sol,"heterogeneity slope, garden (per SD)",0.151824,0.927759
+pano,PA,GPT Sol,"heterogeneity slope, building (per SD)",-0.080030,0.927759
+pano,PA,Gemini 3.1,intercept,6.594782,0.813273
+pano,PA,Gemini 3.1,covariate,0.757616,0.813273
+pano,PA,Gemini 3.1,"area: Louis hall, ground floor",-0.129186,0.813273
+pano,PA,Gemini 3.1,area: Second floor,0.362946,0.813273
+pano,PA,Gemini 3.1,area: Louis balcony,-1.107730,0.813273
+pano,PA,Gemini 3.1,area: Sela hall,-0.847984,0.813273
+pano,PA,Gemini 3.1,heterogeneity (per SD),-0.228020,0.813273
+pano,PA,Gemini 3.1,openness (per SD),0.015744,0.813273
+pano,PA,Gemini 3.1,"heterogeneity slope, garden (per SD)",-0.430823,0.813997
+pano,PA,Gemini 3.1,"heterogeneity slope, building (per SD)",-0.131236,0.813997
+pano,PA,Gemini Carbon,intercept,3.187371,0.915788
+pano,PA,Gemini Carbon,covariate,0.902558,0.915788
+pano,PA,Gemini Carbon,"area: Louis hall, ground floor",-0.596214,0.915788
+pano,PA,Gemini Carbon,area: Second floor,-0.207005,0.915788
+pano,PA,Gemini Carbon,area: Louis balcony,-0.433783,0.915788
+pano,PA,Gemini Carbon,area: Sela hall,-0.960834,0.915788
+pano,PA,Gemini Carbon,heterogeneity (per SD),-0.078516,0.915788
+pano,PA,Gemini Carbon,openness (per SD),-0.138215,0.915788
+pano,PA,Gemini Carbon,"heterogeneity slope, garden (per SD)",-0.065090,0.915795
+pano,PA,Gemini Carbon,"heterogeneity slope, building (per SD)",-0.084985,0.915795
+pano,PA,Qwen3.5,intercept,9.282197,0.659348
+pano,PA,Qwen3.5,covariate,0.673055,0.659348
+pano,PA,Qwen3.5,"area: Louis hall, ground floor",0.090866,0.659348
+pano,PA,Qwen3.5,area: Second floor,-0.076804,0.659348
+pano,PA,Qwen3.5,area: Louis balcony,0.325048,0.659348
+pano,PA,Qwen3.5,area: Sela hall,0.071578,0.659348
+pano,PA,Qwen3.5,heterogeneity (per SD),0.030378,0.659348
+pano,PA,Qwen3.5,openness (per SD),0.039683,0.659348
+pano,PA,Qwen3.5,"heterogeneity slope, garden (per SD)",-0.105114,0.660037
+pano,PA,Qwen3.5,"heterogeneity slope, building (per SD)",0.094459,0.660037
+pano,PA,Qwen3.8,intercept,6.032340,0.657274
+pano,PA,Qwen3.8,covariate,0.699127,0.657274
+pano,PA,Qwen3.8,"area: Louis hall, ground floor",-0.523963,0.657274
+pano,PA,Qwen3.8,area: Second floor,0.657131,0.657274
+pano,PA,Qwen3.8,area: Louis balcony,-0.464443,0.657274
+pano,PA,Qwen3.8,area: Sela hall,0.174302,0.657274
+pano,PA,Qwen3.8,heterogeneity (per SD),-0.094992,0.657274
+pano,PA,Qwen3.8,openness (per SD),-0.043782,0.657274
+pano,PA,Qwen3.8,"heterogeneity slope, garden (per SD)",0.018178,0.657948
+pano,PA,Qwen3.8,"heterogeneity slope, building (per SD)",-0.149400,0.657948
+pano,PA,Kimi K2.6,intercept,9.017497,0.738606
+pano,PA,Kimi K2.6,covariate,0.696519,0.738606
+pano,PA,Kimi K2.6,"area: Louis hall, ground floor",-0.366438,0.738606
+pano,PA,Kimi K2.6,area: Second floor,0.795179,0.738606
+pano,PA,Kimi K2.6,area: Louis balcony,-0.412409,0.738606
+pano,PA,Kimi K2.6,area: Sela hall,-0.435825,0.738606
+pano,PA,Kimi K2.6,heterogeneity (per SD),0.046682,0.738606
+pano,PA,Kimi K2.6,openness (per SD),0.182938,0.738606
+pano,PA,Kimi K2.6,"heterogeneity slope, garden (per SD)",-0.318639,0.744180
+pano,PA,Kimi K2.6,"heterogeneity slope, building (per SD)",0.226953,0.744180
+pano,PA,Kimi K3.1,intercept,6.825294,0.837269
+pano,PA,Kimi K3.1,covariate,0.743721,0.837269
+pano,PA,Kimi K3.1,"area: Louis hall, ground floor",0.220493,0.837269
+pano,PA,Kimi K3.1,area: Second floor,0.995023,0.837269
+pano,PA,Kimi K3.1,area: Louis balcony,0.478411,0.837269
+pano,PA,Kimi K3.1,area: Sela hall,-0.065511,0.837269
+pano,PA,Kimi K3.1,heterogeneity (per SD),0.066999,0.837269
+pano,PA,Kimi K3.1,openness (per SD),0.412858,0.837269
+pano,PA,Kimi K3.1,"heterogeneity slope, garden (per SD)",0.408108,0.841452
+pano,PA,Kimi K3.1,"heterogeneity slope, building (per SD)",-0.090647,0.841452
+pano,NA,GPT-5.4,intercept,3.843603,0.763895
+pano,NA,GPT-5.4,covariate,0.656860,0.763895
+pano,NA,GPT-5.4,"area: Louis hall, ground floor",0.085978,0.763895
+pano,NA,GPT-5.4,area: Second floor,0.030537,0.763895
+pano,NA,GPT-5.4,area: Louis balcony,0.044292,0.763895
+pano,NA,GPT-5.4,area: Sela hall,-0.188728,0.763895
+pano,NA,GPT-5.4,heterogeneity (per SD),-0.007597,0.763895
+pano,NA,GPT-5.4,openness (per SD),0.122005,0.763895
+pano,NA,GPT-5.4,"heterogeneity slope, garden (per SD)",0.038800,0.765361
+pano,NA,GPT-5.4,"heterogeneity slope, building (per SD)",-0.037434,0.765361
+pano,NA,GPT Sol,intercept,3.015300,0.833111
+pano,NA,GPT Sol,covariate,0.742064,0.833111
+pano,NA,GPT Sol,"area: Louis hall, ground floor",0.088802,0.833111
+pano,NA,GPT Sol,area: Second floor,0.061345,0.833111
+pano,NA,GPT Sol,area: Louis balcony,0.047006,0.833111
+pano,NA,GPT Sol,area: Sela hall,-0.014069,0.833111
+pano,NA,GPT Sol,heterogeneity (per SD),-0.009535,0.833111
+pano,NA,GPT Sol,openness (per SD),0.150487,0.833111
+pano,NA,GPT Sol,"heterogeneity slope, garden (per SD)",-0.014824,0.833138
+pano,NA,GPT Sol,"heterogeneity slope, building (per SD)",-0.006392,0.833138
+pano,NA,Gemini 3.1,intercept,5.225186,0.507415
+pano,NA,Gemini 3.1,covariate,0.550984,0.507415
+pano,NA,Gemini 3.1,"area: Louis hall, ground floor",0.066026,0.507415
+pano,NA,Gemini 3.1,area: Second floor,-0.019986,0.507415
+pano,NA,Gemini 3.1,area: Louis balcony,0.031299,0.507415
+pano,NA,Gemini 3.1,area: Sela hall,0.056585,0.507415
+pano,NA,Gemini 3.1,heterogeneity (per SD),0.034892,0.507415
+pano,NA,Gemini 3.1,openness (per SD),-0.025944,0.507415
+pano,NA,Gemini 3.1,"heterogeneity slope, garden (per SD)",0.077855,0.508985
+pano,NA,Gemini 3.1,"heterogeneity slope, building (per SD)",0.011162,0.508985
+pano,NA,Gemini Carbon,intercept,0.917499,0.774012
+pano,NA,Gemini Carbon,covariate,0.911197,0.774012
+pano,NA,Gemini Carbon,"area: Louis hall, ground floor",0.026425,0.774012
+pano,NA,Gemini Carbon,area: Second floor,-0.019817,0.774012
+pano,NA,Gemini Carbon,area: Louis balcony,-0.119803,0.774012
+pano,NA,Gemini Carbon,area: Sela hall,-0.045896,0.774012
+pano,NA,Gemini Carbon,heterogeneity (per SD),-0.045352,0.774012
+pano,NA,Gemini Carbon,openness (per SD),-0.021111,0.774012
+pano,NA,Gemini Carbon,"heterogeneity slope, garden (per SD)",-0.085887,0.775074
+pano,NA,Gemini Carbon,"heterogeneity slope, building (per SD)",-0.023272,0.775074
+pano,NA,Qwen3.5,intercept,6.000844,0.518244
+pano,NA,Qwen3.5,covariate,0.499715,0.518244
+pano,NA,Qwen3.5,"area: Louis hall, ground floor",0.910833,0.518244
+pano,NA,Qwen3.5,area: Second floor,0.385948,0.518244
+pano,NA,Qwen3.5,area: Louis balcony,0.384908,0.518244
+pano,NA,Qwen3.5,area: Sela hall,0.195386,0.518244
+pano,NA,Qwen3.5,heterogeneity (per SD),0.262401,0.518244
+pano,NA,Qwen3.5,openness (per SD),0.006309,0.518244
+pano,NA,Qwen3.5,"heterogeneity slope, garden (per SD)",0.281881,0.518310
+pano,NA,Qwen3.5,"heterogeneity slope, building (per SD)",0.251607,0.518310
+pano,NA,Qwen3.8,intercept,6.850415,0.264772
+pano,NA,Qwen3.8,covariate,0.478380,0.264772
+pano,NA,Qwen3.8,"area: Louis hall, ground floor",0.261278,0.264772
+pano,NA,Qwen3.8,area: Second floor,-0.089621,0.264772
+pano,NA,Qwen3.8,area: Louis balcony,0.087908,0.264772
+pano,NA,Qwen3.8,area: Sela hall,0.107990,0.264772
+pano,NA,Qwen3.8,heterogeneity (per SD),-0.040169,0.264772
+pano,NA,Qwen3.8,openness (per SD),0.037027,0.264772
+pano,NA,Qwen3.8,"heterogeneity slope, garden (per SD)",-0.148977,0.268828
+pano,NA,Qwen3.8,"heterogeneity slope, building (per SD)",0.027499,0.268828
+pano,NA,Kimi K2.6,intercept,6.772993,0.480230
+pano,NA,Kimi K2.6,covariate,0.462176,0.480230
+pano,NA,Kimi K2.6,"area: Louis hall, ground floor",-0.070536,0.480230
+pano,NA,Kimi K2.6,area: Second floor,-0.025961,0.480230
+pano,NA,Kimi K2.6,area: Louis balcony,-0.313654,0.480230
+pano,NA,Kimi K2.6,area: Sela hall,0.262519,0.480230
+pano,NA,Kimi K2.6,heterogeneity (per SD),0.033084,0.480230
+pano,NA,Kimi K2.6,openness (per SD),-0.023423,0.480230
+pano,NA,Kimi K2.6,"heterogeneity slope, garden (per SD)",-0.007065,0.481257
+pano,NA,Kimi K2.6,"heterogeneity slope, building (per SD)",0.053325,0.481257
+pano,NA,Kimi K3.1,intercept,3.849144,0.759007
+pano,NA,Kimi K3.1,covariate,0.692247,0.759007
+pano,NA,Kimi K3.1,"area: Louis hall, ground floor",-0.202596,0.759007
+pano,NA,Kimi K3.1,area: Second floor,-0.357605,0.759007
+pano,NA,Kimi K3.1,area: Louis balcony,-0.484394,0.759007
+pano,NA,Kimi K3.1,area: Sela hall,-0.320689,0.759007
+pano,NA,Kimi K3.1,heterogeneity (per SD),-0.091914,0.759007
+pano,NA,Kimi K3.1,openness (per SD),-0.127933,0.759007
+pano,NA,Kimi K3.1,"heterogeneity slope, garden (per SD)",-0.076724,0.759146
+pano,NA,Kimi K3.1,"heterogeneity slope, building (per SD)",-0.100602,0.759146

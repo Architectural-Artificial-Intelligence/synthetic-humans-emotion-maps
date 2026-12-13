@@ -1,0 +1,21 @@
+rules.json sha256 1f0c3f8b312231860ab5f95167c3ef405a54513423976914f08b278bdb2228ad; RULES_AMENDMENT_1.md sha256 64b52bbf50b1efdc81733a3f05e3a9aa499b762b36d9aebd2d8e9ddc7263a5a8
+Test S: does colour between the dots (weighted mean by walking distance, walls and glass block) guess a hidden spot better than the area mean? A pass needs a gain of at least 10% in at least 6 of the 8 AIs. Gain = 1 - (typical miss of the walking guess) / (typical miss of the area mean).
+
+== PA
+  Yaakov garden (98 spots): 8/8 AIs reach the margin -> PASS
+     gains: GPT-5.4 +0.332*  GPT Sol +0.282*  Gemini 3.1 +0.226*  Gemini Carbon +0.275*  Qwen3.5 +0.261*  Qwen3.8 +0.124*  Kimi K2.6 +0.223*  Kimi K3.1 +0.265*  | consensus +0.325 (information only); * = reaches the margin
+  Louis hall, ground floor (58 spots): 8/8 AIs reach the margin -> PASS
+     gains: GPT-5.4 +0.235*  GPT Sol +0.264*  Gemini 3.1 +0.218*  Gemini Carbon +0.202*  Qwen3.5 +0.189*  Qwen3.8 +0.258*  Kimi K2.6 +0.170*  Kimi K3.1 +0.146*  | consensus +0.232 (information only); * = reaches the margin
+  Second floor (39 spots): 8/8 AIs reach the margin -> PASS
+     gains: GPT-5.4 +0.292*  GPT Sol +0.256*  Gemini 3.1 +0.279*  Gemini Carbon +0.281*  Qwen3.5 +0.174*  Qwen3.8 +0.226*  Kimi K2.6 +0.267*  Kimi K3.1 +0.287*  | consensus +0.293 (information only); * = reaches the margin
+
+== NA
+  Yaakov garden (98 spots): 6/8 AIs reach the margin -> PASS
+     gains: GPT-5.4 +0.118*  GPT Sol +0.225*  Gemini 3.1 +0.098  Gemini Carbon +0.129*  Qwen3.5 +0.147*  Qwen3.8 +0.103*  Kimi K2.6 +0.025  Kimi K3.1 +0.150*  | consensus +0.145 (information only); * = reaches the margin
+  Louis hall, ground floor (58 spots): 5/8 AIs reach the margin -> fail
+     gains: GPT-5.4 +0.183*  GPT Sol +0.241*  Gemini 3.1 +0.036  Gemini Carbon +0.271*  Qwen3.5 +0.022  Qwen3.8 +0.019  Kimi K2.6 +0.152*  Kimi K3.1 +0.193*  | consensus +0.178 (information only); * = reaches the margin
+  Second floor (39 spots): 2/8 AIs reach the margin -> fail
+     gains: GPT-5.4 +0.062  GPT Sol -0.034  Gemini 3.1 +0.192*  Gemini Carbon +0.273*  Qwen3.5 +0.097  Qwen3.8 -0.069  Kimi K2.6 -0.004  Kimi K3.1 +0.088  | consensus +0.161 (information only); * = reaches the margin
+
+Main map, PA shading: Yaakov garden: shading; Louis hall, ground floor: shading; Second floor: shading; Louis balcony: dots only; Sela hall: dots only
+NA supplement panel: Yaakov garden: yes; Louis hall, ground floor: no; Second floor: no

@@ -1,0 +1,58 @@
+{
+  "fingerprints": "rules.json sha256 1f0c3f8b312231860ab5f95167c3ef405a54513423976914f08b278bdb2228ad; RULES_AMENDMENT_1.md sha256 64b52bbf50b1efdc81733a3f05e3a9aa499b762b36d9aebd2d8e9ddc7263a5a8",
+  "drawn_distance": "walk_closed",
+  "PA": {
+    "Yaakov garden": {
+      "ais_reaching_margin": 8,
+      "surface_passes": true,
+      "shading": true
+    },
+    "Louis hall, ground floor": {
+      "ais_reaching_margin": 8,
+      "surface_passes": true,
+      "shading": true
+    },
+    "Second floor": {
+      "ais_reaching_margin": 8,
+      "surface_passes": true,
+      "shading": true
+    },
+    "Louis balcony": {
+      "ais_reaching_margin": null,
+      "surface_passes": null,
+      "shading": false
+    },
+    "Sela hall": {
+      "ais_reaching_margin": null,
+      "surface_passes": null,
+      "shading": false
+    }
+  },
+  "NA": {
+    "Yaakov garden": {
+      "ais_reaching_margin": 6,
+      "surface_passes": true,
+      "shading": true
+    },
+    "Louis hall, ground floor": {
+      "ais_reaching_margin": 5,
+      "surface_passes": false,
+      "shading": false
+    },
+    "Second floor": {
+      "ais_reaching_margin": 2,
+      "surface_passes": false,
+      "shading": false
+    },
+    "Louis balcony": {
+      "ais_reaching_margin": null,
+      "surface_passes": null,
+      "shading": false
+    },
+    "Sela hall": {
+      "ais_reaching_margin": null,
+      "surface_passes": null,
+      "shading": false
+    }
+  }
+}

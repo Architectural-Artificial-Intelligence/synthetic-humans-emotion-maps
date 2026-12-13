@@ -1,0 +1,80 @@
+== 8 views (covariate: single photos, the same 8 images), PA (n = 223; SD of the outcome 3.71, SD of the shift 1.48 points)
+   R2: M0 covariate 0.844 | M1 + area 0.899 | M2 + heterogeneity + openness 0.873 | M3 all 0.903  (M3 - M1 = +0.004)
+   M3 covariate                           +1.085 [+0.997 to +1.131]
+   M3 area: Louis hall, ground floor      +1.347 [+0.098 to +1.870]  VIF 2.12  models same sign 8/8
+   M3 area: Second floor                  +1.687 [+0.122 to +2.423]  VIF 2.37  models same sign 8/8
+   M3 area: Louis balcony                 +2.933 [+1.164 to +3.696]  VIF 1.84  models same sign 8/8
+   M3 area: Sela hall                     +2.500 [+0.733 to +3.567]  VIF 1.44  models same sign 8/8
+   M3 heterogeneity (per SD)              +0.251 [-0.080 to +0.536]  VIF 1.28  models same sign 8/8
+   M3 openness (per SD)                   +0.040 [-0.428 to +0.220]  VIF 3.00  models same sign 4/8
+   area Louis hall, ground floor  M1 +1.237 -> M3 +1.347
+   area Second floor              M1 +1.736 -> M3 +1.687
+   area Louis balcony             M1 +2.847 -> M3 +2.933
+   area Sela hall                 M1 +2.730 -> M3 +2.500
+   Moran's I of the M3 residuals +0.257 (p = 0.001, 999 shuffles within area)
+   M4 (heterogeneity x building; R2 0.917): garden slope -0.439 [-0.743 to -0.055], models same sign 8/8; building slope +0.577 [+0.244 to +0.799], models same sign 8/8
+
+== 8 views (covariate: single photos, the same 8 images), NA (n = 223; SD of the outcome 1.04, SD of the shift 0.63 points)
+   R2: M0 covariate 0.677 | M1 + area 0.742 | M2 + heterogeneity + openness 0.742 | M3 all 0.751  (M3 - M1 = +0.009)
+   M3 covariate                           +0.963 [+0.835 to +1.067]
+   M3 area: Louis hall, ground floor      -0.235 [-0.452 to +0.137]  VIF 2.01  models same sign 7/8
+   M3 area: Second floor                  -0.402 [-0.678 to +0.038]  VIF 2.51  models same sign 7/8
+   M3 area: Louis balcony                 -0.282 [-0.550 to +0.168]  VIF 1.77  models same sign 7/8
+   M3 area: Sela hall                     -0.402 [-0.729 to +0.048]  VIF 1.49  models same sign 6/8
+   M3 heterogeneity (per SD)              -0.008 [-0.154 to +0.105]  VIF 1.66  models same sign 4/8
+   M3 openness (per SD)                   +0.181 [+0.068 to +0.343]  VIF 3.51  models same sign 7/8
+   area Louis hall, ground floor  M1 -0.402 -> M3 -0.235
+   area Second floor              M1 -0.675 -> M3 -0.402
+   area Louis balcony             M1 -0.556 -> M3 -0.282
+   area Sela hall                 M1 -0.720 -> M3 -0.402
+   Moran's I of the M3 residuals +0.145 (p = 0.001, 999 shuffles within area)
+   M4 (heterogeneity x building; R2 0.773): garden slope +0.183 [-0.070 to +0.460], models same sign 8/8; building slope -0.145 [-0.253 to +0.040], models same sign 7/8
+
+== panorama (covariate: 8 views), PA (n = 223; SD of the outcome 3.23, SD of the shift 0.98 points)
+   R2: M0 covariate 0.941 | M1 + area 0.943 | M2 + heterogeneity + openness 0.941 | M3 all 0.943  (M3 - M1 = +0.000)
+   M3 covariate                           +0.836 [+0.808 to +0.873]
+   M3 area: Louis hall, ground floor      -0.160 [-0.840 to +0.629]  VIF 2.02  models same sign 6/8
+   M3 area: Second floor                  +0.180 [-0.305 to +1.034]  VIF 2.41  models same sign 5/8
+   M3 area: Louis balcony                 -0.228 [-0.610 to +0.530]  VIF 1.73  models same sign 5/8
+   M3 area: Sela hall                     -0.609 [-1.065 to +0.266]  VIF 1.45  models same sign 6/8
+   M3 heterogeneity (per SD)              -0.033 [-0.153 to +0.054]  VIF 1.26  models same sign 5/8
+   M3 openness (per SD)                   -0.023 [-0.181 to +0.221]  VIF 2.99  models same sign 3/8
+   area Louis hall, ground floor  M1 -0.130 -> M3 -0.160
+   area Second floor              M1 +0.201 -> M3 +0.180
+   area Louis balcony             M1 -0.197 -> M3 -0.228
+   area Sela hall                 M1 -0.612 -> M3 -0.609
+   Moran's I of the M3 residuals +0.113 (p = 0.002, 999 shuffles within area)
+   M4 (heterogeneity x building; R2 0.944): garden slope +0.095 [-0.043 to +0.289], models same sign 4/8; building slope -0.094 [-0.254 to +0.045], models same sign 6/8
+
+== panorama (covariate: 8 views), NA (n = 223; SD of the outcome 0.84, SD of the shift 0.46 points)
+   R2: M0 covariate 0.813 | M1 + area 0.818 | M2 + heterogeneity + openness 0.819 | M3 all 0.823  (M3 - M1 = +0.005)
+   M3 covariate                           +0.756 [+0.638 to +0.834]
+   M3 area: Louis hall, ground floor      +0.119 [-0.173 to +0.391]  VIF 2.00  models same sign 6/8
+   M3 area: Second floor                  +0.015 [-0.241 to +0.218]  VIF 2.55  models same sign 3/8
+   M3 area: Louis balcony                 -0.005 [-0.254 to +0.177]  VIF 1.79  models same sign 3/8
+   M3 area: Sela hall                     +0.112 [-0.242 to +0.401]  VIF 1.51  models same sign 4/8
+   M3 heterogeneity (per SD)              -0.051 [-0.095 to +0.013]  VIF 1.48  models same sign 5/8
+   M3 openness (per SD)                   +0.052 [-0.053 to +0.142]  VIF 3.18  models same sign 4/8
+   area Louis hall, ground floor  M1 +0.060 -> M3 +0.119
+   area Second floor              M1 -0.086 -> M3 +0.015
+   area Louis balcony             M1 -0.108 -> M3 -0.005
+   area Sela hall                 M1 -0.006 -> M3 +0.112
+   Moran's I of the M3 residuals +0.139 (p = 0.001, 999 shuffles within area)
+   M4 (heterogeneity x building; R2 0.823): garden slope -0.078 [-0.176 to +0.031], models same sign 5/8; building slope -0.037 [-0.099 to +0.023], models same sign 4/8
+
+Shift (8 views - single photos, 8-model mean) by heterogeneity tercile (cut over all 223 points):
+   PA garden   low    n= 40  shift +2.08  heterogeneity 1.22
+   PA garden   middle n= 33  shift +2.19  heterogeneity 2.06
+   PA garden   high   n= 25  shift +1.09  heterogeneity 3.59
+   PA building low    n= 34  shift +2.78  heterogeneity 1.04
+   PA building middle n= 41  shift +3.17  heterogeneity 2.13
+   PA building high   n= 50  shift +3.93  heterogeneity 3.86
+   NA garden   low    n= 42  shift +0.13  heterogeneity 0.33
+   NA garden   middle n= 31  shift +0.17  heterogeneity 0.79
+   NA garden   high   n= 25  shift +0.15  heterogeneity 2.32
+   NA building low    n= 32  shift -0.49  heterogeneity 0.35
+   NA building middle n= 43  shift -0.43  heterogeneity 0.80
+   NA building high   n= 50  shift -0.48  heterogeneity 2.12
+
+Openness by area (mean [min-max]): Louis balcony 0.29 [0.05-0.49]; Louis hall, ground floor 0.42 [0.09-0.81]; Second floor 0.27 [0.06-0.59]; Sela hall 0.24 [0.06-0.50]; Yaakov garden 0.73 [0.23-0.92]
+Blocks for the bootstrap: 20 (area x quadrant)

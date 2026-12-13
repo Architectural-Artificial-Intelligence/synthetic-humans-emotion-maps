@@ -1,0 +1,8 @@
+Saved before any per-spot disagreement value or check result was computed.
+Time (local): 2026-12-05 01:39:33 +0530
+ba9f744e985ebd6786279a9e426618ed140097984c321dc699d8079e2fc59159 *RULES.md
+1f0c3f8b312231860ab5f95167c3ef405a54513423976914f08b278bdb2228ad *rules.json
+
+Amendment 1 saved before any score-based test ran (authors' decision: drop the wall and glass test).
+Time (local): 2026-12-05 01:45:58 +0530
+64b52bbf50b1efdc81733a3f05e3a9aa499b762b36d9aebd2d8e9ddc7263a5a8 *RULES_AMENDMENT_1.md

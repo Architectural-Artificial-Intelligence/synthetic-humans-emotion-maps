@@ -1,0 +1,15 @@
+# Versions used for the chapter's results (Python 3.11)
+numpy==1.25.2
+pandas==2.1.4
+scipy==1.11.4
+statsmodels==0.14.6
+scikit-learn==1.9.0
+scikit-image==0.26.0
+matplotlib==3.10.9
+ezdxf==1.4.5
+pillow==12.2.0
+pymupdf
+# only for lens calibration and image segmentation
+opencv-python
+torch==2.7.1
+transformers==4.33.3

@@ -1,0 +1,37 @@
+format,score,type,n,mean_z,sd_z
+panorama,PA,backroom,9,-1.868,0.834
+panorama,PA,foyer,52,-0.361,0.592
+panorama,PA,garden,16,0.423,0.558
+panorama,PA,hall,22,1.227,0.51
+panorama,PA,passage,14,-0.773,0.982
+panorama,PA,paved,110,0.115,0.744
+panorama,NA,backroom,9,2.231,1.211
+panorama,NA,foyer,52,-0.314,0.439
+panorama,NA,garden,16,-0.735,0.46
+panorama,NA,hall,22,-0.348,0.336
+panorama,NA,passage,14,0.382,0.856
+panorama,NA,paved,110,0.094,0.637
+8 views,PA,backroom,9,-1.734,0.648
+8 views,PA,foyer,52,-0.387,0.615
+8 views,PA,garden,16,0.306,0.603
+8 views,PA,hall,22,1.271,0.442
+8 views,PA,passage,14,-0.815,1.05
+8 views,PA,paved,110,0.13,0.788
+8 views,NA,backroom,9,2.124,1.261
+8 views,NA,foyer,52,-0.31,0.418
+8 views,NA,garden,16,-0.57,0.562
+8 views,NA,hall,22,-0.307,0.317
+8 views,NA,passage,14,0.563,0.886
+8 views,NA,paved,110,0.045,0.724
+single photos,PA,backroom,9,-1.627,0.443
+single photos,PA,foyer,52,-0.723,0.649
+single photos,PA,garden,16,0.904,0.464
+single photos,PA,hall,22,1.046,0.595
+single photos,PA,passage,14,-1.089,0.725
+single photos,PA,paved,110,0.273,0.739
+single photos,NA,backroom,9,1.97,1.777
+single photos,NA,foyer,52,-0.089,0.32
+single photos,NA,garden,16,-0.692,0.519
+single photos,NA,hall,22,0.397,0.727
+single photos,NA,passage,14,1.124,1.462
+single photos,NA,paved,110,-0.241,0.625

@@ -1,0 +1,72 @@
+Valid ratings at the plan points: 53,520; missing input_tokens 0, output_tokens 0; output_tokens >= reasoning_tokens in every row: True (so reasoning is counted inside output tokens)
+saved output\results\rq3_runs\format_cost.csv
+Check against runs_needed.csv: points equal in all 48 rows; rel1 max |diff| 4.92e-07
+
+Tokens per point and run (mean over valid ratings; single photos = 8 requests)
+model          | input: single  8 views  panorama | output: single  8 views  panorama
+GPT-5.4        |        12,504   10,253     2,837 |          4,466      697       624
+GPT Sol        |        12,504   10,253     2,837 |          3,385      454       423
+Gemini 3.1     |        11,472    9,149     1,473 |          9,453    1,388     1,425
+Gemini Carbon  |        11,712    9,193     1,502 |         19,694    2,812     2,622
+Qwen3.5        |        10,616    8,156     1,382 |         11,611    1,584     1,523
+Qwen3.8        |        11,456    8,702     2,504 |          8,411    1,247     1,152
+Kimi K2.6      |        13,688   11,424     3,125 |         16,310    2,241     2,129
+Kimi K3.1      |        14,376   11,537     3,211 |          4,701      635       602
+One single-photo run buys 1.20-1.32 runs of 8 views in input tokens, 6.40-7.45 in output tokens, 1.48-2.62 in input + output tokens (8 in requests)
+One single-photo run buys 4.38-7.80 runs of panorama in input tokens, 6.64-7.99 in output tokens, 4.87-7.65 in input + output tokens (8 in requests)
+
+== Single photos (one run) minus 8 views at the same budget: reliability difference [95% paired bootstrap CI]
+-- PA
+model          rel1 single |           equal requests |       equal input tokens |       equal input+output | single ahead when
+GPT-5.4              0.990 |  -0.003 [-0.005, -0.001] |  +0.038 [+0.029, +0.049] |  +0.028 [+0.021, +0.037] | output/input price ratio below 132.1
+GPT Sol              0.996 |  -0.000 [-0.001, +0.001] |  +0.022 [+0.016, +0.029] |  +0.017 [+0.013, +0.023] | any price ratio
+Gemini 3.1           0.976 |  +0.000 [-0.006, +0.007] |  +0.111 [+0.083, +0.147] |  +0.066 [+0.047, +0.091] | any price ratio
+Gemini Carbon        0.995 |  +0.001 [-0.001, +0.002] |  +0.030 [+0.023, +0.040] |  +0.012 [+0.009, +0.018] | any price ratio
+Qwen3.5              0.956 |  +0.004 [-0.006, +0.017] |  +0.194 [+0.158, +0.243] |  +0.107 [+0.082, +0.143] | any price ratio
+Qwen3.8              0.918 |  -0.014 [-0.032, +0.005] |  +0.226 [+0.182, +0.282] |  +0.145 [+0.109, +0.191] | output/input price ratio below 195.0
+Kimi K2.6            0.962 |  +0.000 [-0.008, +0.011] |  +0.172 [+0.134, +0.222] |  +0.089 [+0.065, +0.122] | any price ratio
+Kimi K3.1            0.983 |  -0.006 [-0.010, -0.003] |  +0.049 [+0.037, +0.063] |  +0.036 [+0.027, +0.048] | output/input price ratio below 29.3
+   equal requests            : single photos ahead in 4/8 models (CI above 0 in 0, below 0 in 2); difference -0.014 to +0.004
+   equal input tokens        : single photos ahead in 8/8 models (CI above 0 in 8, below 0 in 0); difference +0.022 to +0.226
+   equal input+output tokens : single photos ahead in 8/8 models (CI above 0 in 8, below 0 in 0); difference +0.012 to +0.145
+-- NA
+model          rel1 single |           equal requests |       equal input tokens |       equal input+output | single ahead when
+GPT-5.4              0.971 |  -0.010 [-0.022, -0.004] |  +0.082 [+0.052, +0.135] |  +0.060 [+0.037, +0.103] | output/input price ratio below 43.1
+GPT Sol              0.982 |  -0.002 [-0.014, +0.003] |  +0.075 [+0.052, +0.110] |  +0.060 [+0.041, +0.089] | output/input price ratio below 233.2
+Gemini 3.1           0.819 |  -0.117 [-0.180, -0.069] |  +0.124 [+0.036, +0.228] |  +0.036 [-0.039, +0.122] | output/input price ratio below 1.9
+Gemini Carbon        0.985 |  -0.003 [-0.010, +0.002] |  +0.055 [+0.037, +0.084] |  +0.020 [+0.010, +0.035] | output/input price ratio below 19.8
+Qwen3.5              0.878 |  -0.014 [-0.046, +0.021] |  +0.306 [+0.241, +0.385] |  +0.177 [+0.124, +0.248] | output/input price ratio below 91.0
+Qwen3.8              0.771 |  -0.019 [-0.094, +0.065] |  +0.388 [+0.293, +0.486] |  +0.286 [+0.190, +0.394] | any price ratio
+Kimi K2.6            0.875 |  -0.045 [-0.090, -0.008] |  +0.245 [+0.167, +0.337] |  +0.117 [+0.056, +0.194] | output/input price ratio below 8.0
+Kimi K3.1            0.969 |  -0.011 [-0.025, -0.000] |  +0.087 [+0.051, +0.152] |  +0.065 [+0.037, +0.119] | output/input price ratio below 31.9
+   equal requests            : single photos ahead in 0/8 models (CI above 0 in 0, below 0 in 4); difference -0.117 to -0.002
+   equal input tokens        : single photos ahead in 8/8 models (CI above 0 in 8, below 0 in 0); difference +0.055 to +0.388
+   equal input+output tokens : single photos ahead in 8/8 models (CI above 0 in 7, below 0 in 0); difference +0.020 to +0.286
+
+== Single photos (one run) minus panorama at the same budget: reliability difference [95% paired bootstrap CI]
+-- PA
+model          rel1 single |           equal requests |       equal input tokens |       equal input+output | single ahead when
+GPT-5.4              0.990 |  -0.003 [-0.005, -0.001] |  +0.003 [+0.001, +0.006] |  +0.002 [-0.000, +0.004] | output/input price ratio below 4.6
+GPT Sol              0.996 |  +0.001 [-0.000, +0.002] |  +0.005 [+0.003, +0.007] |  +0.004 [+0.002, +0.006] | any price ratio
+Gemini 3.1           0.976 |  +0.008 [+0.001, +0.016] |  +0.009 [+0.002, +0.017] |  +0.011 [+0.004, +0.020] | any price ratio
+Gemini Carbon        0.995 |  +0.001 [+0.000, +0.003] |  +0.002 [+0.000, +0.003] |  +0.002 [+0.000, +0.004] | any price ratio
+Qwen3.5              0.956 |  +0.019 [+0.006, +0.037] |  +0.022 [+0.008, +0.040] |  +0.022 [+0.009, +0.040] | any price ratio
+Qwen3.8              0.918 |  -0.007 [-0.025, +0.011] |  +0.042 [+0.018, +0.070] |  +0.024 [+0.003, +0.049] | output/input price ratio below 68.4
+Kimi K2.6            0.962 |  +0.010 [-0.001, +0.024] |  +0.046 [+0.029, +0.072] |  +0.027 [+0.014, +0.048] | any price ratio
+Kimi K3.1            0.983 |  +0.001 [-0.004, +0.005] |  +0.014 [+0.008, +0.022] |  +0.011 [+0.005, +0.018] | any price ratio
+   equal requests            : single photos ahead in 6/8 models (CI above 0 in 3, below 0 in 1); difference -0.007 to +0.019
+   equal input tokens        : single photos ahead in 8/8 models (CI above 0 in 8, below 0 in 0); difference +0.002 to +0.046
+   equal input+output tokens : single photos ahead in 8/8 models (CI above 0 in 7, below 0 in 0); difference +0.002 to +0.027
+-- NA
+model          rel1 single |           equal requests |       equal input tokens |       equal input+output | single ahead when
+GPT-5.4              0.971 |  +0.000 [-0.013, +0.008] |  +0.022 [+0.011, +0.037] |  +0.017 [+0.006, +0.030] | any price ratio
+GPT Sol              0.982 |  +0.003 [-0.011, +0.010] |  +0.018 [+0.006, +0.031] |  +0.015 [+0.003, +0.027] | any price ratio
+Gemini 3.1           0.819 |  -0.072 [-0.146, +0.007] |  -0.069 [-0.143, +0.010] |  -0.062 [-0.137, +0.021] | never (this format is ahead at any price ratio)
+Gemini Carbon        0.985 |  -0.006 [-0.011, -0.001] |  -0.005 [-0.011, -0.001] |  -0.005 [-0.011, -0.001] | never (this format is ahead at any price ratio)
+Qwen3.5              0.878 |  -0.008 [-0.049, +0.031] |  -0.004 [-0.046, +0.037] |  -0.004 [-0.045, +0.037] | never (this format is ahead at any price ratio)
+Qwen3.8              0.771 |  -0.013 [-0.091, +0.069] |  +0.096 [+0.006, +0.192] |  +0.059 [-0.027, +0.151] | any price ratio
+Kimi K2.6            0.875 |  +0.001 [-0.034, +0.064] |  +0.084 [+0.034, +0.183] |  +0.043 [+0.002, +0.126] | any price ratio
+Kimi K3.1            0.969 |  -0.008 [-0.021, +0.009] |  +0.010 [-0.004, +0.041] |  +0.006 [-0.008, +0.034] | output/input price ratio below 4.7
+   equal requests            : single photos ahead in 3/8 models (CI above 0 in 0, below 0 in 1); difference -0.072 to +0.003
+   equal input tokens        : single photos ahead in 5/8 models (CI above 0 in 4, below 0 in 1); difference -0.069 to +0.096
+   equal input+output tokens : single photos ahead in 5/8 models (CI above 0 in 3, below 0 in 1); difference -0.062 to +0.059

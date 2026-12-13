@@ -1,0 +1,7 @@
+format,score,rho_between_runs,rho_3runs
+panorama,PA,0.0803,0.2075
+panorama,NA,0.4097,0.6755
+8 views,PA,0.0964,0.2425
+8 views,NA,0.353,0.6208
+single photos,PA,0.381,0.6487
+single photos,NA,0.5083,0.7561

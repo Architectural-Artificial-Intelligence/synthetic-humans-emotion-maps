@@ -1,0 +1,6 @@
+rules.json sha256 1f0c3f8b312231860ab5f95167c3ef405a54513423976914f08b278bdb2228ad; RULES_AMENDMENT_1.md sha256 64b52bbf50b1efdc81733a3f05e3a9aa499b762b36d9aebd2d8e9ddc7263a5a8
+Plans and positions only; no score is read here.
+
+Yaakov garden: 98 spots; grid 901 x 641 cells of 36.1 cm; usual spacing 10.78 m; spots that reach no other spot (guess = area mean): 0 []
+Louis hall, ground floor: 58 spots; grid 817 x 901 cells of 15.2 cm; usual spacing 7.91 m; spots that reach no other spot (guess = area mean): 1 ['ג2']
+Second floor: 39 spots; grid 797 x 901 cells of 10.6 cm; usual spacing 7.10 m; spots that reach no other spot (guess = area mean): 0 []

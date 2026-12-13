@@ -1,0 +1,32 @@
+Single-photo format, 4 level views per point, 3 runs each.
+direction matters = % of points where the view matters more than run noise (p < .05).
+spread = best minus worst view (PA/NA run 10-50). noise = spread expected from run noise alone.
+
+GPT-5.4        PA  direction matters   90%  spread median  5.4 (top 10% > 10.3)  noise  1.2  up-level  +0.6 (up higher at  64%)
+GPT-5.4        NA  direction matters   60%  spread median  1.4 (top 10% >  3.5)  noise  0.6  up-level  -0.3 (up higher at  42%)
+GPT Sol        PA  direction matters   93%  spread median  5.0 (top 10% >  9.6)  noise  0.8  up-level  +0.4 (up higher at  64%)
+GPT Sol        NA  direction matters   67%  spread median  1.1 (top 10% >  3.4)  noise  0.4  up-level  -0.1 (up higher at  41%)
+Gemini 3.1     PA  direction matters   69%  spread median  6.4 (top 10% > 11.1)  noise  2.2  up-level  -0.0 (up higher at  52%)
+Gemini 3.1     NA  direction matters   36%  spread median  1.8 (top 10% >  6.0)  noise  1.0  up-level  -0.2 (up higher at  40%)
+Gemini Carbon  PA  direction matters   96%  spread median  5.3 (top 10% >  9.6)  noise  0.7  up-level  -0.9 (up higher at  46%)
+Gemini Carbon  NA  direction matters   87%  spread median  1.4 (top 10% >  4.1)  noise  0.3  up-level  -0.1 (up higher at  40%)
+Qwen3.5        PA  direction matters   50%  spread median  5.5 (top 10% >  9.8)  noise  2.6  up-level  +0.1 (up higher at  57%)
+Qwen3.5        NA  direction matters   29%  spread median  3.5 (top 10% >  6.6)  noise  2.1  up-level  -0.4 (up higher at  37%)
+Qwen3.8        PA  direction matters   38%  spread median  4.1 (top 10% >  6.8)  noise  2.3  up-level  +0.4 (up higher at  56%)
+Qwen3.8        NA  direction matters   23%  spread median  2.6 (top 10% >  4.4)  noise  1.8  up-level  -0.3 (up higher at  40%)
+Kimi K2.6      PA  direction matters   60%  spread median  4.5 (top 10% >  8.5)  noise  1.9  up-level  +0.6 (up higher at  65%)
+Kimi K2.6      NA  direction matters   26%  spread median  1.6 (top 10% >  3.3)  noise  1.0  up-level  +0.0 (up higher at  43%)
+Kimi K3.1      PA  direction matters   76%  spread median  5.0 (top 10% >  8.9)  noise  1.4  up-level  +0.1 (up higher at  59%)
+Kimi K3.1      NA  direction matters   58%  spread median  1.5 (top 10% >  4.6)  noise  0.6  up-level  -0.2 (up higher at  31%)
+
+Do models agree on the best view at a point? (level views; chance = 25% same best)
+  PA: most positive view - same pick in 57% of model pairs (chance 25%); 5+ of 8 models pick the same view at 71% of points; mean profile r between models 0.67
+      Fleiss' kappa 0.42 [95% CI 0.38-0.46] (expected agreement 25.4%); chance of 5+ of 8: 10.9% if the views were equally likely, 12.0% with the observed shares; tied best views: 14 model-points (mean of 1000 random tie-breaks)
+      within-model retest kappa (best view of 1 run vs the mean of the other 2): GPT-5.4 0.66, GPT Sol 0.71, Gemini 3.1 0.48, Gemini Carbon 0.73, Qwen3.5 0.32, Qwen3.8 0.28, Kimi K2.6 0.31, Kimi K3.1 0.49 | mean 0.50
+      outdoors: same pick 53% of pairs (98 points); 5+ of 8 at 67% of points; kappa 0.37
+      indoors: same pick 59% of pairs (125 points); 5+ of 8 at 74% of points; kappa 0.45
+  NA: most negative view - same pick in 53% of model pairs (chance 25%); 5+ of 8 models pick the same view at 70% of points; mean profile r between models 0.49
+      Fleiss' kappa 0.37 [95% CI 0.33-0.42] (expected agreement 25.2%); chance of 5+ of 8: 10.9% if the views were equally likely, 11.5% with the observed shares; tied best views: 31 model-points (mean of 1000 random tie-breaks)
+      within-model retest kappa (best view of 1 run vs the mean of the other 2): GPT-5.4 0.48, GPT Sol 0.59, Gemini 3.1 0.32, Gemini Carbon 0.69, Qwen3.5 0.30, Qwen3.8 0.16, Kimi K2.6 0.24, Kimi K3.1 0.54 | mean 0.41
+      outdoors: same pick 52% of pairs (98 points); 5+ of 8 at 66% of points; kappa 0.35
+      indoors: same pick 55% of pairs (125 points); 5+ of 8 at 73% of points; kappa 0.39

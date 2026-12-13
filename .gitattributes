@@ -1,0 +1,2 @@
+# Keep files byte for byte, because the map rules are checked by sha256
+* -text

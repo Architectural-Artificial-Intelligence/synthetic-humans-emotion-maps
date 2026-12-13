@@ -1,0 +1,3 @@
+score,older_pairs,newer_pairs,older_vs_newer,same_company
+PA,0.747,0.544,0.648,0.684
+NA,0.449,0.469,0.495,0.644

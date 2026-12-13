@@ -1,0 +1,21 @@
+rules.json sha256 1f0c3f8b312231860ab5f95167c3ef405a54513423976914f08b278bdb2228ad
+cut-offs: some >= 0.5, strong >= 1.0 (SD of the 8 AIs' z-scores)
+
+panorama       PA: 223 spots | agree 183 (82%) | some 40 (18%) | strong 0 (0%) | median SD 0.36 | spots with fewer than 8 AIs: 0
+panorama       NA: 223 spots | agree 105 (47%) | some 101 (45%) | strong 17 (8%) | median SD 0.51 | spots with fewer than 8 AIs: 0
+8 views        PA: 223 spots | agree 207 (93%) | some 16 (7%) | strong 0 (0%) | median SD 0.33 | spots with fewer than 8 AIs: 0
+8 views        NA: 223 spots | agree 114 (51%) | some 94 (42%) | strong 15 (7%) | median SD 0.49 | spots with fewer than 8 AIs: 0
+single photos  PA: 223 spots | agree 223 (100%) | some 0 (0%) | strong 0 (0%) | median SD 0.19 | spots with fewer than 8 AIs: 0
+single photos  NA: 223 spots | agree 172 (77%) | some 50 (22%) | strong 1 (0%) | median SD 0.39 | spots with fewer than 8 AIs: 0
+
+Panorama, by area:
+  PA Yaakov garden              n= 98 | agree 86 | some 12 | strong 0 | median SD 0.35
+  PA Louis hall, ground floor   n= 58 | agree 49 | some 9 | strong 0 | median SD 0.36
+  PA Louis balcony              n= 19 | agree 13 | some 6 | strong 0 | median SD 0.44
+  PA Second floor               n= 39 | agree 28 | some 11 | strong 0 | median SD 0.40
+  PA Sela hall                  n=  9 | agree 7 | some 2 | strong 0 | median SD 0.33
+  NA Yaakov garden              n= 98 | agree 42 | some 48 | strong 8 | median SD 0.53
+  NA Louis hall, ground floor   n= 58 | agree 25 | some 27 | strong 6 | median SD 0.54
+  NA Louis balcony              n= 19 | agree 11 | some 7 | strong 1 | median SD 0.49
+  NA Second floor               n= 39 | agree 21 | some 17 | strong 1 | median SD 0.48
+  NA Sela hall                  n=  9 | agree 6 | some 2 | strong 1 | median SD 0.46
