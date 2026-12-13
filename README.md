@@ -59,11 +59,6 @@ npm install
 node scripts/batch.js build
 ```
 
-## Not included
-
-- The photographs, because they show passers-by. The scripts that read images (`pano_segment.py`, `rq3_segment.py`, `scene_features.py`, `sample_panoramas.py`) need them, but their outputs are here, except the figure of sample panoramas.
-- The providers' full raw responses, because of their size.
-
 ## Licence
 
 The code is under the MIT licence (see `LICENSE`). The licence does not cover the plans in `data/site/`.
